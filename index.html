@@ -87,12 +87,123 @@ footer{padding:16px 0 25px;border-top:1px solid var(--rule);color:var(--muted);f
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{font-size:11pt;background:#fff}.wrapper{margin:0;padding:0;max-width:none;border:0;box-shadow:none}nav,.skip{display:none}.site-header{padding:0 0 10px}article,.education li{break-inside:avoid}a{color:inherit}}
+
+/* Handheld-inspired accents: original geometric terrain, pixel typography, and card frames. */
+@font-face{font-family:"Pixelify Sans";src:url("assets/pixelify-sans.ttf") format("truetype");font-style:normal;font-weight:400 700;font-display:swap}
+:root{--ink:#26392f;--muted:#506257;--link:#285b48;--accent:#43724e;--rule:#d2ddca;--paper:#fffdf4;--canvas:#dcebd5;--soft:#e5efdc;--sand:#f9eac1;--blue:#e1eef3;--outline:#45654d;--pixel-font:"Pixelify Sans","Courier New",monospace}
+body{background-color:var(--canvas);background-image:linear-gradient(45deg,#cde1c8 25%,transparent 25%,transparent 75%,#cde1c8 75%,#cde1c8),linear-gradient(45deg,#cde1c8 25%,transparent 25%,transparent 75%,#cde1c8 75%,#cde1c8);background-position:0 0,12px 12px;background-size:24px 24px}
+.wrapper{max-width:1080px;background:var(--paper);border:3px solid var(--outline);box-shadow:7px 7px 0 #acc8a3,12px 12px 0 #9ab594;border-radius:0;margin:28px auto;padding:0 28px}
+.site-header{padding:22px 0 0;border:0}
+.map-banner{position:relative;display:flex;align-items:center;justify-content:space-between;height:63px;padding:0 15px;background:#deebd4;border:2px solid var(--outline);box-shadow:3px 3px 0 #bdcdb2;overflow:hidden}
+.map-banner svg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.map-tag{position:relative;z-index:1;background:#fff8dc;border:2px solid #41664c;padding:4px 9px;box-shadow:3px 3px 0 #5f8465;color:#294b36;font:600 1rem/1.1 var(--pixel-font);letter-spacing:.075em}
+.map-dots{position:relative;z-index:1;display:flex;gap:5px;align-items:center;padding:8px;background:#f8efd3;border:2px solid #64836b;box-shadow:2px 2px 0 #86a786}
+.map-dots i{display:block;width:8px;height:8px;background:#84ac79;box-shadow:inset 2px 2px 0 #bbd6a2}
+.map-dots i:nth-child(2){background:#e5c776;box-shadow:inset 2px 2px 0 #fae5a5}.map-dots i:nth-child(3){background:#83afc0;box-shadow:inset 2px 2px 0 #b9d5df}
+.identity{margin-top:13px;border:2px solid var(--outline);box-shadow:4px 4px 0 #c5d8b9;background:linear-gradient(90deg,#fffdf2 0%,#fffdf2 66%,#f2f5e5 100%);padding:24px 24px 21px;grid-template-columns:minmax(0,1fr) 226px;gap:10px 26px;position:relative}
+.identity:before,.identity:after{content:"";position:absolute;width:7px;height:7px;background:#cfaa63;box-shadow:2px 2px 0 #526e4e;top:4px;left:4px}
+.identity:after{top:auto;left:auto;bottom:5px;right:5px;background:#90b5a0}
+.identity-copy{align-self:end}
+.eyebrow{font-family:var(--pixel-font);font-size:1.03rem;letter-spacing:.055em;color:#4b714e;margin-bottom:7px;text-transform:uppercase;gap:8px}
+.pixel-mark{width:8px;height:8px;box-shadow:8px 0 #91bf86,0 8px #c8dfa9,8px 8px #dcb365;margin-right:8px}
+h1{font:700 clamp(2.65rem,5.5vw,4.15rem)/1.02 var(--pixel-font);letter-spacing:-.045em;color:#294935;text-shadow:2px 2px #dce8c9;margin:0 0 11px}
+.subtitle{font-size:1.12rem;line-height:1.45;color:#435c48;font-weight:600}
+.avatar-frame{border:3px solid #405f46;background:#fdf7dc;padding:5px;box-shadow:5px 5px 0 #b0c6a4;outline:2px solid #cfdda9;outline-offset:-6px}
+.avatar-frame::before,.avatar-frame::after{width:12px;height:12px;outline:2px solid #405f46;top:-5px;left:-5px;background:#87aa73}
+.avatar-frame::after{top:auto;left:auto;right:-5px;bottom:-5px;background:#dbb768}
+.profile-links{gap:6px}
+.profile-links a{border:1.5px solid #9cad92;background:#fafbee;color:#30523b;padding:6px 11px;border-radius:0;box-shadow:2px 2px 0 #d5e0c7;font-size:.89rem}
+.profile-links a.primary-link{background:#dceabc;border-color:#6f936e;box-shadow:2px 2px 0 #a9c59c;color:#29482f}
+.profile-links a:hover{background:#f8e6ac;box-shadow:2px 2px 0 #d5b868;transform:translate(-1px,-1px)}
+nav{position:relative;display:flex;gap:9px;margin-top:16px;padding:0 0 14px;border-bottom:3px solid #91aa82}
+nav a{display:inline-flex;gap:7px;align-items:center;font:600 1.08rem/1.2 var(--pixel-font);padding:8px 15px;color:#34513c;background:#e7efdb;border:2px solid #75966d;box-shadow:3px 3px 0 #b7caa9}
+nav a:hover{background:#faedc2;text-decoration:none;color:#34513c;border-color:#b6a56c}
+nav a:first-child{background:#d5e7bb}
+.menu-icon{width:13px;height:13px;flex:none;shape-rendering:crispEdges;color:#486a4c}
+main{padding:9px 0 20px}
+section{margin:24px 0 32px}
+h2{font:650 1.8rem/1.15 var(--pixel-font);letter-spacing:.01em;gap:11px;padding:9px 0 9px 10px;border-bottom:2px solid #9cba8f;border-left:5px solid #7da367;background:linear-gradient(90deg,#e4edce,#fffdf4 84%);color:#304f38}
+h2::before{display:none}
+.section-icon{width:20px;height:20px;flex:none;color:#49724e;shape-rendering:crispEdges}
+.about-copy{padding:5px 3px 0}
+.interests{gap:9px;margin:14px 0 0}
+.interests li{display:flex;align-items:center;gap:7px;border:1.5px solid #92b18a;border-left:4px solid #719864;border-radius:0;padding:6px 10px;background:#e9f1d9;box-shadow:2px 2px 0 #d4e3c7;font-weight:600}
+.interests li:nth-child(2){background:#e3edf4;border-color:#a6bfd0;border-left-color:#7ba4b5;color:#35586b;box-shadow:2px 2px 0 #c5d9e2}
+.interests li:nth-child(3){background:#faeec7;border-color:#d3c18b;border-left-color:#bd9c4f;color:#64512a;box-shadow:2px 2px 0 #e9dcb5}
+.skill-icon{width:16px;height:16px;shape-rendering:crispEdges;flex:none}
+.year{font:600 1.13rem/1.15 var(--pixel-font);gap:7px;margin:24px 0 11px;color:#35523a;letter-spacing:0}
+.year::before{content:"";width:10px;height:10px;background:#729b64;box-shadow:3px 3px 0 #dbe5c8;margin-right:3px}
+.year::after{height:3px;background:repeating-linear-gradient(90deg,#b8cba8 0 8px,transparent 8px 13px)}
+.publication{border:1.5px solid #d6ddce;border-left:3px solid #a5bc98;background:#fffef8;margin:0 0 10px;padding:13px 15px;box-shadow:3px 3px 0 #edf0e3;gap:21px;align-items:center}
+.publication:first-of-type{border:2px solid #83a577;border-left:5px solid #74a26a;background:#fffff6;box-shadow:4px 4px 0 #d9e5cb}
+.publication:last-of-type{border-bottom:1.5px solid #d6ddce}
+.paper-figure a{border-radius:0;border:1.5px solid #afc2a6;box-shadow:3px 3px 0 #e2ebd8}
+.paper-title{font-size:1.055rem;color:#284936}
+.latest-label{display:inline-flex;align-items:center;gap:5px;color:#4b693c;background:#e6eab5;border:1px solid #a5b175;padding:1px 7px;margin-bottom:4px;font:600 .88rem/1.25 var(--pixel-font);letter-spacing:.035em}
+.latest-label::before{content:"";width:6px;height:6px;background:#88a15c;box-shadow:2px 2px 0 #d5df99}
+.resources a{border-radius:0;border-color:#a7bda0;background:#edf3e4;box-shadow:2px 2px 0 #dce6d4;font-size:.81rem;padding:2px 8px}
+.resources a.code-link{background:#e9f2f7;border-color:#a8c2cf;box-shadow:2px 2px 0 #d5e3e9}
+.education li{border-left:3px solid #b6c7a3;padding-left:12px}.education li+li{border-top:1px dashed #cfdbc4}
+footer{border-top:3px solid #8dac7a;padding-top:14px;position:relative}
+footer::before{content:"";display:block;position:absolute;right:0;top:-7px;width:12px;height:12px;background:#8dac7a;box-shadow:-14px 0 #d4cb90,-28px 0 #91b5af}
+@media(max-width:760px){.wrapper{margin:12px 14px;padding:0 19px;box-shadow:5px 5px 0 #acc8a3}.identity{grid-template-columns:minmax(0,1fr) 170px;padding:18px 16px;gap:10px 16px}.map-banner{height:51px}h1{font-size:3.3rem}.publication{grid-template-columns:185px minmax(0,1fr)}}
+@media(max-width:600px){body{background:var(--paper)}.wrapper{margin:0;max-width:none;border:0;box-shadow:none;padding:0 15px}.site-header{padding-top:12px}.map-banner{height:46px;padding:0 9px}.map-tag{font-size:.84rem;padding:3px 6px}.map-dots{padding:5px;gap:3px}.map-dots i{width:6px;height:6px}.identity{grid-template-columns:minmax(0,1fr) 105px;padding:13px 10px;gap:12px 11px}.identity-copy{align-self:center}.avatar-frame{border:2px solid #405f46;padding:3px;box-shadow:3px 3px 0 #b0c6a4}.avatar-frame::before,.avatar-frame::after{width:7px;height:7px}.eyebrow{font-size:.77rem;gap:4px}.pixel-mark{transform:scale(.8) translateY(-3px)}h1{font-size:clamp(1.95rem,8.3vw,2.75rem);margin-bottom:6px}.subtitle{font-size:.91rem;line-height:1.4}.profile-links{grid-column:1/-1;gap:5px}.profile-links a{font-size:.77rem;padding:4px 7px}.identity:before,.identity:after{width:5px;height:5px}nav{gap:7px;margin-top:11px;padding-bottom:12px}nav a{font-size:.93rem;padding:6px 9px;gap:4px}h2{font-size:1.5rem;padding:8px 0 8px 8px}.section-icon{width:17px;height:17px}.interests{gap:7px}.interests li{font-size:.82rem;padding:5px 8px}.publication{grid-template-columns:1fr;padding:12px;gap:13px}.paper-figure{max-width:100%}.paper-figure a{height:155px}.year{margin:19px 0 9px}}
+@media print{body{background:#fff}.wrapper{border:0;box-shadow:none}.map-banner{display:none}.identity{border:0;box-shadow:none;background:white}.publication,.paper-figure a{box-shadow:none}h1,h2,.year{font-family:Arial,sans-serif;text-shadow:none}.publication:first-of-type{box-shadow:none}}
+
+/* Restrained two-tone palette: readable identity, pixel accents around the content. */
+:root{--ink:#29382f;--muted:#68736a;--link:#3d6650;--accent:#5c8066;--rule:#d7ded3;--paper:#fcfbf6;--canvas:#ebefe7;--soft:#edf1e5;--outline:#738b75}
+body{background-color:var(--canvas);background-image:linear-gradient(45deg,#e2e8df 25%,transparent 25%,transparent 75%,#e2e8df 75%,#e2e8df),linear-gradient(45deg,#e2e8df 25%,transparent 25%,transparent 75%,#e2e8df 75%,#e2e8df)}
+.wrapper{border-color:#6c8570;box-shadow:6px 6px 0 #d1ded0,10px 10px 0 #c1cfc0}
+.map-banner{background:#e6ece1;border-color:#7c9480;box-shadow:3px 3px 0 #d3ded0}
+.map-tag{background:#f7f8f0;border-color:#718b74;color:#405d47;box-shadow:2px 2px 0 #9daf9c}
+.map-dots{background:#f5f7ee;border-color:#9bad99;box-shadow:2px 2px 0 #c2d0be}
+.map-dots i,.map-dots i:nth-child(2),.map-dots i:nth-child(3){background:#90ab91;box-shadow:inset 2px 2px 0 #c6d5be}
+.identity{background:#fdfcf7;border-color:#7b927c;box-shadow:4px 4px 0 #dce5d5}
+.identity:before,.identity:after{background:#98b09a;box-shadow:2px 2px 0 #c8d7c4}
+.eyebrow{color:#597762}
+.pixel-mark{background:#7b9a7e;box-shadow:8px 0 #aabfa7,0 8px #c9d7c4,8px 8px #dbe5d6}
+h1{font:690 clamp(2.4rem,5vw,3.55rem)/1.1 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.045em;color:#263b30;text-shadow:none;margin-bottom:9px}
+.subtitle{color:#58685c;font-weight:500}
+.avatar-frame{border-color:#58755e;background:#f7f8f0;box-shadow:5px 5px 0 #d3dfcc;outline-color:#c0d0b9}
+.avatar-frame::before,.avatar-frame::after{background:#a0b59a;outline-color:#66846b}
+.profile-links a,.profile-links a.primary-link{background:#f4f6ef;border-color:#aabbaa;color:#3b5c45;box-shadow:2px 2px 0 #e0e8dc}
+.profile-links a.primary-link{background:#e3ebdc;border-color:#96b096;box-shadow:2px 2px 0 #d1dfca}
+.profile-links a:hover{background:#dce8d6;box-shadow:2px 2px 0 #c6d8be}
+nav{border-color:#a7bda4}nav a,nav a:first-child{color:#3b5b46;background:#e8eee2;border-color:#91a990;box-shadow:2px 2px 0 #d1ddcc}
+nav a:hover{background:#dae7d5;border-color:#7d9f80}
+h2{background:linear-gradient(90deg,#e8eee2,#fcfbf6 86%);border-color:#a8bca3;border-left-color:#8ba88c;color:#3a5a45}
+.section-icon,.menu-icon{color:#63886a}
+.interests li,.interests li:nth-child(2),.interests li:nth-child(3){color:#43614a;background:#eef2e8;border-color:#b7c7b3;border-left-color:#91ad90;box-shadow:2px 2px 0 #dde7d7}
+.year{color:#52765a}.year::before{background:#8aa78c;box-shadow:3px 3px 0 #dde5d6}.year::after{background:repeating-linear-gradient(90deg,#c3d0bd 0 8px,transparent 8px 13px)}
+.publication{border-color:#d9e1d6;border-left-color:#b8cbb4;background:#fdfdfa;box-shadow:3px 3px 0 #eaf0e5}
+.publication:first-of-type{border-color:#9ab49a;border-left-color:#8da98c;background:#fcfdf8;box-shadow:3px 3px 0 #e1e9dc}
+.latest-label{color:#4f7355;background:#e8efdf;border-color:#adbfaa}
+.latest-label::before{background:#88a789;box-shadow:2px 2px 0 #ceddc6}
+.paper-figure a{border-color:#b7c9b5;box-shadow:2px 2px 0 #e3eae0}
+.resources a,.resources a.code-link{color:#43674e;background:#eef3e9;border-color:#b7c8b3;box-shadow:2px 2px 0 #e0e9dc}
+.resources a:hover,.resources a.code-link:hover{background:#dce8d7;border-color:#a0bda0}
+footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0 #b5cbb3,-28px 0 #d7e2d2}
+@media(max-width:760px){.wrapper{box-shadow:4px 4px 0 #d1ded0}h1{font-size:2.9rem}}
+@media(max-width:600px){body{background:var(--paper)}.wrapper{box-shadow:none}h1{font-size:clamp(1.85rem,7.8vw,2.45rem);margin-bottom:6px}.avatar-frame{box-shadow:3px 3px 0 #d3dfcc}}
+@media print{.wrapper,.identity,.publication,.publication:first-of-type,.paper-figure a{box-shadow:none}h1{font-family:Arial,sans-serif}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrapper">
   <header class="site-header">
+    <div class="map-banner" aria-hidden="true">
+<svg viewBox="0 0 240 15" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
+<rect width="240" height="15" fill="#e2eae0"/>
+<path d="M0 8h10V5h11V3h13V5h8v3h14V6h13V4h14v2h10v2h23V5h9V3h15v2h12v3h17V6h13V3h14v2h14v3h19v-3h21v10H0Z" fill="#b1c6af"/>
+<path d="M0 10h18V8h12V7h13v2h12v1h22V8h15V7h12v2h20v1h12V8h10V6h15v2h11v2h21V8h12V6h18v2h17v7H0Z" fill="#8caa8d"/>
+<rect y="12" width="240" height="3" fill="#cbdac2"/>
+<path d="M0 13h39v-1h14v1h30v-1h16v1h44v-1h13v1h39v-1h12v1h33v2H0Z" fill="#dce2cc"/>
+<path d="M185 11h12v-1h11v1h11v4h-34Z" fill="#a2bdaa"/><path d="M190 12h9v1h-9zm14 1h10v1h-10z" fill="#d1e0cd"/>
+<g fill="#f1f4ea"><path d="M7 2h3v-1h7v1h4v2H7Z"/><path d="M103 1h5v-1h10v1h4v2h-19Z"/><path d="M206 2h4v-1h9v1h4v2h-17Z"/></g>
+<g fill="#80a184"><path d="M35 11h1V9h1v2h1v1h-3Z"/><path d="M68 12h1v-2h1v2h1v1h-3Z"/><path d="M112 11h1V9h1v2h1v1h-3Z"/><path d="M174 11h1V9h1v2h1v1h-3Z"/><path d="M234 12h1v-2h1v2h1v1h-3Z"/></g>
+<g fill="#dfe7d6"><rect x="51" y="9" width="2" height="2"/><rect x="151" y="10" width="2" height="2"/><rect x="228" y="10" width="2" height="2"/></g>
+</svg><span class="map-tag">RESEARCH ARCHIVE</span><span class="map-dots"><i></i><i></i><i></i></span></div>
     <div class="identity">
       <div class="identity-copy">
         <p class="eyebrow"><span class="pixel-mark" aria-hidden="true"></span> Research · Singapore</p>
@@ -111,27 +222,28 @@ footer{padding:16px 0 25px;border-top:1px solid var(--rule);color:var(--muted);f
       </div>
     </div>
     <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#publications">Publications</a><a href="#education">Education</a>
+      <a href="#about"><svg class="menu-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 1h6v2h2v5h-2v2H5V8H3V3h2zM4 11h8v2h2v3H2v-3h2z"/></svg>About</a><a href="#publications"><svg class="menu-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2h6v1h2V2h6v12H9v1H7v-1H1zM3 4v8h4V4zm6 0v8h4V4zM4 5h2v1H4zm6 0h2v1h-2z"/></svg>Publications</a><a href="#education"><svg class="menu-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1h2v1h2v1h2v1h2v2h-2v1h-2v1H4V7H2V6H0V4h2V3h2V2h2V1zM3 9h2v1h6V9h2v4h-2v1H5v-1H3zM14 7h1v6h-1z"/></svg>Education</a>
     </nav>
   </header>
   <main id="main">
     <section id="about">
-      <h2>About</h2>
+      <h2><svg class="section-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 1h6v2h2v5h-2v2H5V8H3V3h2zM4 11h8v2h2v3H2v-3h2z"/></svg>About</h2>
       <div class="about-copy">
         <p>I work on speech and audio intelligence, with a focus on building natural, efficient and responsive speech systems. My research spans speech large language models, real-time simultaneous speech-to-speech translation, controllable speech synthesis, and brain-inspired computing.</p>
         <p>I received my Ph.D. from the National University of Singapore (NUS) in June 2026 under the supervision of Prof. <a href="https://www.colips.org/~eleliha/">Haizhou Li</a> and Prof. Mike Zheng Shou. I then joined Tencent Singapore as a Senior Researcher. My earlier work explores efficient speech processing with spiking neural networks.</p>
       </div>
       <ul class="interests" aria-label="Research interests">
-        <li>Speech LLMs</li><li>Simultaneous Speech Translation</li><li>Speech Synthesis</li><li>Neuromorphic Computing</li>
+        <li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 6h2v4H1zm3-3h2v10H4zm3 2h2v6H7zm3-4h2v14h-2zm3 5h2v4h-2z"/></svg>Speech LLMs</li><li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 3h9V1h2v2h2v2h-2v2h-2V5H1zm14 8H6v2H4v-2H2V9h2V7h2v2h9z"/></svg>Simultaneous Speech Translation</li><li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 7h2V5h2V3h2V1h2v14H7v-2H5v-2H3V9H1zm10-3h2v2h1v4h-1v2h-2v-2h1V6h-1z"/></svg>Speech Synthesis</li><li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 2h4v4H2zm8 0h4v4h-4zM6 7h4v3H6zm-4 3h4v4H2zm8 0h4v4h-4zM6 3h4v1H6zM3 6h1v4H3zm9 0h1v4h-1zM6 12h4v1H6z"/></svg>Neuromorphic Computing</li>
       </ul>
     </section>
     <section id="publications">
-      <h2>Publications</h2>
+      <h2><svg class="section-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2h6v1h2V2h6v12H9v1H7v-1H1zM3 4v8h4V4zm6 0v8h4V4zM4 5h2v1H4zm6 0h2v1h-2z"/></svg>Publications</h2>
       <p class="intro-note">Selected publications in reverse chronological order. My name is highlighted in bold; <span class="corresponding-mark">†</span> indicates my corresponding authorship.</p>
       <h3 class="year">2026</h3>
       <article class="publication" data-date="2026-12">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2612.26159#page=5" aria-label="View original figure in paper"><img src="assets/livoice.webp" alt="Unified streaming Thinker–Talker architecture" width="859" height="525" loading="eager" decoding="async"></a></figure>
         <div class="paper-details">
+          <span class="latest-label">LATEST</span>
           <div class="paper-title"><a href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a></div>
           <p class="authors">Hao Guo, Wenqiang Liu, <strong>Zeyang Song</strong>, Haoming Li, Yangjing Zhou, et al.</p>
           <p class="venue">arXiv:2612.26159, 2026 · <time class="date" datetime="2026-12">Dec 2026</time></p>
@@ -270,7 +382,7 @@ footer{padding:16px 0 25px;border-top:1px solid var(--rule);color:var(--muted);f
       </article>
     </section>
     <section id="education">
-      <h2>Education</h2>
+      <h2><svg class="section-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1h2v1h2v1h2v1h2v2h-2v1h-2v1H4V7H2V6H0V4h2V3h2V2h2V1zM3 9h2v1h6V9h2v4h-2v1H5v-1H3zM14 7h1v6h-1z"/></svg>Education</h2>
       <ul class="education">
         <li><span class="date">2021–2026</span><div><strong>National University of Singapore</strong><small>Ph.D., graduated June 2026 · Supervisors: Prof. Haizhou Li and Prof. Mike Zheng Shou</small></div></li>
         <li><span class="date">2021</span><div><strong>National University of Singapore</strong><small>M.Sc. in Computer Science</small></div></li>
