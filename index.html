@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zeyang Song's research in speech large language models, simultaneous speech translation, speech synthesis, and neuromorphic computing.">
+<meta name="author" content="Zeyang Song">
+<title>Zeyang Song | Academic Homepage</title>
+<link rel="canonical" href="https://pooookeman.github.io/">
+<style>
+:root { color-scheme: light; --ink:#222833; --muted:#596471; --link:#245b83; --rule:#dce2e7; --paper:#fff; --soft:#f5f7f9; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; overflow-wrap:break-word; }
+a { color:var(--link); text-decoration:none; }
+a:hover { text-decoration:underline; text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid var(--link); outline-offset:4px; }
+.skip { position:absolute; left:1rem; top:-4rem; padding:.65rem; background:white; border:1px solid var(--rule); z-index:10; }
+.skip:focus { top:1rem; }
+.wrapper { max-width:950px; margin:0 auto; padding:0 30px; }
+.site-header { padding:46px 0 22px; border-bottom:1px solid var(--rule); }
+h1,h2,h3,p { margin-top:0; }
+h1 { font-size:2.55rem; font-weight:650; line-height:1.2; letter-spacing:-.035em; margin-bottom:7px; }
+.subtitle { font-size:1.04rem; color:var(--muted); margin-bottom:9px; }
+.profile-links { display:flex; flex-wrap:wrap; gap:.35rem 1rem; margin:0 0 20px; font-size:.95rem; }
+.profile-links a { font-weight:500; }
+nav { display:flex; flex-wrap:wrap; gap:.4rem 1.55rem; font-size:.94rem; }
+nav a { color:#394755; padding:3px 0; }
+nav a:hover { color:var(--link); }
+main { padding:4px 0 25px; }
+section { margin:31px 0 36px; scroll-margin-top:18px; }
+h2 { font-size:1.5rem; line-height:1.3; font-weight:650; letter-spacing:-.012em; padding-bottom:8px; margin-bottom:15px; border-bottom:1px solid var(--rule); }
+.about-copy { max-width:820px; }
+.about-copy p { margin-bottom:13px; }
+.interests { display:flex; flex-wrap:wrap; gap:6px 12px; list-style:none; padding:0; margin:10px 0 0; }
+.interests li { padding:3px 10px; background:var(--soft); border:1px solid #e4e8ec; border-radius:3px; font-size:.9rem; }
+.year { margin:25px 0 8px; font-size:1.08rem; color:#475667; font-weight:650; }
+.year:first-of-type { margin-top:12px; }
+.publication { border-bottom:1px solid #eef0f2; padding:17px 0 18px; display:grid; grid-template-columns:224px minmax(0,1fr); gap:20px; }
+.paper-figure { margin:0; width:100%; align-self:start; }
+.paper-figure a { display:flex; align-items:center; justify-content:center; min-height:128px; height:142px; border:1px solid var(--rule); border-radius:5px; padding:7px; background:#fff; }
+.paper-figure a:hover { border-color:var(--link); }
+.paper-figure img { display:block; max-width:100%; max-height:100%; object-fit:contain; width:auto; height:auto; }
+.publication.no-figure { grid-template-columns:minmax(0,1fr); }
+.publication.no-figure .paper-details { margin-left:244px; }
+.paper-details .date { display:inline; font-style:normal; font-size:inherit; }
+.paper-details .venue { margin-bottom:5px; }
+.publication:last-of-type { border-bottom:0; }
+.date { font-size:.85rem; font-variant-numeric:tabular-nums; color:var(--muted); padding-top:2px; white-space:nowrap; }
+.paper-title { font-size:1.055rem; font-weight:600; line-height:1.45; margin-bottom:3px; }
+.authors { font-size:.92rem; line-height:1.55; margin:0 0 3px; color:#4a5360; }
+.authors strong { color:var(--ink); font-weight:650; }
+.corresponding-mark { color:var(--link); font-weight:700; }
+.venue { font-size:.92rem; font-style:italic; color:var(--muted); margin:0 0 4px; }
+.resources { display:flex; flex-wrap:wrap; gap:.15rem .85rem; font-size:.88rem; }
+.resources a { font-weight:500; }
+.intro-note { color:var(--muted); font-size:.93rem; margin:0 0 12px; }
+.education { list-style:none; margin:0; padding:0; }
+.education li { display:grid; grid-template-columns:120px minmax(0,1fr); gap:14px; padding:10px 0; }
+.education li + li { border-top:1px solid #eef0f2; }
+.education strong { font-weight:600; }
+.education small { display:block; font-size:.9rem; color:var(--muted); }
+.figure-credits { margin-top:4px; } .figure-credits summary { cursor:pointer; width:max-content; } .figure-credits p { margin:5px 0 0; }
+footer { padding:17px 0 30px; border-top:1px solid var(--rule); color:var(--muted); font-size:.85rem; }
+@media(max-width:600px) {
+  .wrapper{padding:0 20px;} .site-header{padding:28px 0 15px;} h1{font-size:2.02rem;}
+  nav{gap:.25rem 1rem;} section{margin:24px 0 30px;} h2{font-size:1.37rem;}
+  .publication{grid-template-columns:1fr; gap:10px; padding:16px 0;} .paper-figure{max-width:300px;} .paper-figure a{height:155px;} .publication.no-figure .paper-details{margin-left:0;}
+  .date{white-space:normal;padding:0;} .year{margin-top:22px;}
+  .education li{grid-template-columns:1fr;gap:2px;} .profile-links{gap:.25rem .8rem;}
+}
+@media(prefers-reduced-motion:reduce) { html{scroll-behavior:auto;} }
+@media print {
+  body { font-size:11pt; } .wrapper{padding:0;max-width:none;} nav,.skip{display:none;} 
+  .site-header{padding:0 0 10px;} article,.education li{break-inside:avoid;} a{color:inherit;} 
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrapper">
+  <header class="site-header">
+    <h1>Zeyang Song</h1>
+    <p class="subtitle">Senior Researcher, Tencent Singapore</p>
+    <div class="profile-links" aria-label="Research profiles">
+      <a href="mailto:zeyang_song@u.nus.edu">Email</a>
+      <a href="https://github.com/Pooookeman">GitHub</a>
+      <a href="https://orcid.org/0009-0006-4162-3046">ORCID</a>
+      <a href="https://aclanthology.org/people/zeyang-song/">ACL Anthology</a>
+      <a href="https://cde.nus.edu.sg/ece/zeyang-song/">NUS Profile</a>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#publications">Publications</a><a href="#education">Education</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-copy">
+        <p>I work on speech and audio intelligence, with a focus on building natural, efficient and responsive speech systems. My research spans speech large language models, real-time simultaneous speech-to-speech translation, controllable speech synthesis, and brain-inspired computing.</p>
+        <p>I received my Ph.D. from the National University of Singapore (NUS) in June 2026 under the supervision of Prof. <a href="https://www.colips.org/~eleliha/">Haizhou Li</a> and Prof. Mike Zheng Shou. I then joined Tencent Singapore as a Senior Researcher. My earlier work explores efficient speech processing with spiking neural networks.</p>
+      </div>
+      <ul class="interests" aria-label="Research interests">
+        <li>Speech LLMs</li><li>Simultaneous Speech Translation</li><li>Speech Synthesis</li><li>Neuromorphic Computing</li>
+      </ul>
+    </section>
+    <section id="publications">
+      <h2>Publications</h2>
+      <p class="intro-note">Selected publications in reverse chronological order. My name is highlighted in bold; <span class="corresponding-mark">†</span> indicates my corresponding authorship.</p>
+      <h3 class="year">2026</h3>
+      <article class="publication" data-date="2026-12">
+        <figure class="paper-figure"><a href="https://arxiv.org/pdf/2612.26159#page=5" aria-label="View original figure in paper"><img src="assets/livoice.webp" alt="Unified streaming Thinker–Talker architecture" width="859" height="525" loading="eager" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a></div>
+          <p class="authors">Hao Guo, Wenqiang Liu, <strong>Zeyang Song</strong>, Haoming Li, Yangjing Zhou, et al.</p>
+          <p class="venue">arXiv:2612.26159, 2026 · <time class="date" datetime="2026-12">Dec 2026</time></p>
+          <div class="resources"><a href="https://arxiv.org/abs/2612.26159">[Paper]</a><a href="https://github.com/Tencent/LIVoice-Simul">[Code]</a><a href="https://huggingface.co/tencent/LIVoice-Simul-4B">[Model]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2026-10">
+        <figure class="paper-figure"><a href="https://aclanthology.org/2026.emnlp-main.1229.pdf#page=2" aria-label="View original figure in paper"><img src="assets/loop.webp" alt="Closed-loop TTS with filter, judge and refiner stages" width="848" height="342" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://aclanthology.org/2026.emnlp-main.1229/">Diagnose, Then Refine: A Closed-Loop TTS System with AudioLLM-Guided Correction (LoopTTS)</a></div>
+          <p class="authors"><strong>Zeyang Song</strong>, Tianchi Liu, Tianrui Wang, Chenglin Xu, Yiwen Guo, Haizhou Li</p>
+          <p class="venue">EMNLP 2026 (Main Conference) · <time class="date" datetime="2026-10">Oct 2026</time></p>
+          <div class="resources"><a href="https://aclanthology.org/2026.emnlp-main.1229/">[Paper]</a><a href="https://arxiv.org/abs/2608.28970">[arXiv]</a><a href="https://github.com/Pooookeman/LoopTTS">[Code]</a><a href="https://pooookeman.github.io/LoopTTS/">[Demo]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2026-10">
+        <figure class="paper-figure"><a href="https://aclanthology.org/2026.emnlp-main.736.pdf#page=5" aria-label="View original figure in paper"><img src="assets/emotra.webp" alt="EmoTra-TTS model overview" width="894" height="545" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://aclanthology.org/2026.emnlp-main.736/">EmoTra-TTS: Smooth Intra-Utterance Emotion Transitions for Speech Synthesis</a></div>
+          <p class="authors">Tianchi Liu, <strong>Zeyang Song</strong><sup class="corresponding-mark" title="Co-corresponding author" aria-label="Co-corresponding author">†</sup>, Tianrui Wang, Zhipeng Li, Chenglin Xu, Yiwen Guo</p>
+          <p class="venue">EMNLP 2026 (Main Conference) · <time class="date" datetime="2026-10">Oct 2026</time></p>
+          <div class="resources"><a href="https://aclanthology.org/2026.emnlp-main.736/">[Paper]</a><a href="https://github.com/Liu-Tianchi/EmoTra-TTS">[Code]</a><a href="https://liu-tianchi.github.io/EmoTra_DemoPage/">[Demo]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2026-09">
+        <figure class="paper-figure"><a href="https://www.isca-archive.org/interspeech_2026/lin26j_interspeech.pdf#page=2" aria-label="View original figure in paper"><img src="assets/first.webp" alt="First-to-Spike early-exit framework" width="451" height="425" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://www.isca-archive.org/interspeech_2026/lin26j_interspeech.html">First-to-Spike: An Early-Exit Framework for Rapid and Energy-Efficient Spiking Neural Networks</a></div>
+          <p class="authors">Zheyuan Lin, Sirui Li, <strong>Zeyang Song</strong>, Zhiqi Zhang, Siqi Cai, Haizhou Li</p>
+          <p class="venue">Interspeech 2026 · <time class="date" datetime="2026-09">Sep 2026</time></p>
+          <div class="resources"><a href="https://www.isca-archive.org/interspeech_2026/lin26j_interspeech.html">[Paper]</a><a href="https://github.com/PatrickZLin/F2S">[Code]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2026-07">
+        <figure class="paper-figure"><a href="https://www.sciencedirect.com/science/article/pii/S0893608026008294" aria-label="View original figure in paper"><img src="assets/mtrev.webp" alt="Comparison of reversible training architectures" width="696" height="287" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://doi.org/10.1016/j.neunet.2026.109370">MT-RevSNN: Memory and Time Efficient Reversible Framework for Hierarchical Spiking Transformer</a></div>
+          <p class="authors">Sirui Li, <strong>Zeyang Song</strong><sup class="corresponding-mark" title="Co-corresponding author" aria-label="Co-corresponding author">†</sup>, Xueyi Zhang, Shaochen Zhang, Zheyuan Lin, Siqi Cai, Haizhou Li</p>
+          <p class="venue">Neural Networks, published online July 2026 (January 2027 issue) · <time class="date" datetime="2026-07">Jul 2026</time></p>
+          <div class="resources"><a href="https://doi.org/10.1016/j.neunet.2026.109370">[Paper]</a><a href="https://www.sciencedirect.com/science/article/pii/S0893608026008294">[Code (supplementary)]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2026-06">
+        <figure class="paper-figure"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.pdf" aria-label="View original figure in paper"><img src="assets/mixer.webp" alt="Multi-Delay Mixer with learnable temporal delay branches" width="646" height="335" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://dblp.org/rec/conf/cvpr/ShiLSLZWWZY26">Temporal Interaction in Spiking Transformers with Multi-Delay Mixer</a></div>
+          <p class="authors">Kexin Shi, Hanwen Liu, <strong>Zeyang Song</strong>, Yang Liu, Jieyuan Zhang, Shuai Wang, Jibin Wu, Malu Zhang, Yang Yang</p>
+          <p class="venue">CVPR 2026 · <time class="date" datetime="2026-06">Jun 2026</time></p>
+          <div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.html">[Paper]</a><a href="https://dblp.org/rec/conf/cvpr/ShiLSLZWWZY26">[DBLP record]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2026-03">
+        <figure class="paper-figure"><a href="https://arxiv.org/pdf/2507.07396#page=4" aria-label="View original figure in paper"><img src="assets/iml.webp" alt="IML-Spikeformer architecture" width="1000" height="666" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://doi.org/10.1109/TNNLS.2025.3615971">IML-Spikeformer: Input-Aware Multilevel Spiking Transformer for Speech Processing</a></div>
+          <p class="authors"><strong>Zeyang Song</strong>, Shimin Zhang, Yuhong Chou, Jibin Wu, Haizhou Li</p>
+          <p class="venue">IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 37(3), 2026 · <time class="date" datetime="2026-03">Mar 2026</time></p>
+          <div class="resources"><a href="https://doi.org/10.1109/TNNLS.2025.3615971">[Paper]</a><a href="https://arxiv.org/abs/2507.07396">[arXiv]</a><a href="https://github.com/Pooookeman/IML-Spikeformer">[Code]</a></div>
+        </div>
+      </article>
+      <h3 class="year">2025</h3>
+      <article class="publication" data-date="2025-10">
+        <figure class="paper-figure"><a href="https://arxiv.org/pdf/2507.04368#page=2" aria-label="View original figure in paper"><img src="assets/waspaa.webp" alt="Unified speech enhancement framework" width="255" height="332" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://doi.org/10.1109/WASPAA66052.2025.11230983">Long-Context Modeling Networks for Monaural Speech Enhancement: A Comparative Study</a></div>
+          <p class="authors">Qiquan Zhang, Moran Chen, <strong>Zeyang Song</strong>, Hexin Liu, Xiangyu Zhang, Haizhou Li</p>
+          <p class="venue">IEEE WASPAA 2025 · <time class="date" datetime="2025-10">Oct 2025</time></p>
+          <div class="resources"><a href="https://doi.org/10.1109/WASPAA66052.2025.11230983">[Paper]</a><a href="https://arxiv.org/abs/2507.04368">[arXiv]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2025-07">
+        <figure class="paper-figure"><a href="https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25cp/zhang25cp.pdf#page=6" aria-label="View original figure in paper"><img src="assets/koop.webp" alt="KoopSTD comparison of dynamical-system metrics" width="953" height="131" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://proceedings.mlr.press/v267/zhang25cp.html">KoopSTD: Reliable Similarity Analysis between Dynamical Systems via Approximating Koopman Spectrum with Timescale Decoupling</a></div>
+          <p class="authors">Shimin Zhang, Ziyuan Ye, Yinsong Yan, <strong>Zeyang Song</strong>, Yujie Wu, Jibin Wu</p>
+          <p class="venue">ICML 2025 · <time class="date" datetime="2025-07">Jul 2025</time></p>
+          <div class="resources"><a href="https://proceedings.mlr.press/v267/zhang25cp.html">[Paper]</a><a href="https://github.com/ZhangShimin1/KoopSTD">[Code]</a></div>
+        </div>
+      </article>
+      <h3 class="year">2024</h3>
+      <article class="publication" data-date="2024-09">
+        <figure class="paper-figure"><a href="https://www.isca-archive.org/interspeech_2024/song24c_interspeech.pdf#page=2" aria-label="View original figure in paper"><img src="assets/ed.webp" alt="ED-sKWS architecture and early decision mechanism" width="465" height="403" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://www.isca-archive.org/interspeech_2024/song24c_interspeech.html">ED-sKWS: Early-Decision Spiking Neural Networks for Rapid, and Energy-Efficient Keyword Spotting</a></div>
+          <p class="authors"><strong>Zeyang Song</strong>, Qianhui Liu, Qu Yang, Yizhou Peng, Haizhou Li</p>
+          <p class="venue">Interspeech 2024 · <time class="date" datetime="2024-09">Sep 2024</time></p>
+          <div class="resources"><a href="https://www.isca-archive.org/interspeech_2024/song24c_interspeech.html">[Paper]</a><a href="https://github.com/Pooookeman/ED-sKWS">[Code]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2024-04">
+        <figure class="paper-figure"><a href="https://arxiv.org/pdf/2309.09469#page=2" aria-label="View original figure in paper"><img src="assets/leaf.webp" alt="Spiking-LEAF auditory frontend" width="394" height="277" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://doi.org/10.1109/ICASSP48485.2024.10446789">Spiking-LEAF: A Learnable Auditory Front-End for Spiking Neural Networks</a></div>
+          <p class="authors"><strong>Zeyang Song</strong>, Jibin Wu, Malu Zhang, Mike Zheng Shou, Haizhou Li</p>
+          <p class="venue">ICASSP 2024 · <time class="date" datetime="2024-04">Apr 2024</time></p>
+          <div class="resources"><a href="https://doi.org/10.1109/ICASSP48485.2024.10446789">[Paper]</a><a href="https://arxiv.org/abs/2309.09469">[arXiv]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2024-04">
+        <figure class="paper-figure"><a href="https://arxiv.org/pdf/2403.05772#page=2" aria-label="View original figure in paper"><img src="assets/svad.webp" alt="Spiking neural voice activity detection architecture" width="432" height="466" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://arxiv.org/abs/2403.05772">sVAD: A Robust, Low-Power, and Light-Weight Voice Activity Detection with Spiking Neural Networks</a></div>
+          <p class="authors">Qu Yang, Qianhui Liu, Nan Li, Meng Ge, <strong>Zeyang Song</strong>, Haizhou Li</p>
+          <p class="venue">ICASSP 2024 · <time class="date" datetime="2024-04">Apr 2024</time></p>
+          <div class="resources"><a href="https://arxiv.org/abs/2403.05772">[Paper]</a></div>
+        </div>
+      </article>
+      <h3 class="year">2022</h3>
+      <article class="publication" data-date="2022-10">
+        <figure class="paper-figure"><a href="https://arxiv.org/pdf/2111.14448#page=4" aria-label="View original figure in paper"><img src="assets/ava.webp" alt="Audio-visual speaker diarization system" width="814" height="202" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://doi.org/10.1145/3503161.3548027">AVA-AVD: Audio-Visual Speaker Diarization in the Wild</a></div>
+          <p class="authors">Eric Zhongcong Xu, <strong>Zeyang Song</strong>, Satoshi Tsutsui, Chao Feng, Mang Ye, Mike Zheng Shou</p>
+          <p class="venue">ACM Multimedia 2022 · <time class="date" datetime="2022-10">Oct 2022</time></p>
+          <div class="resources"><a href="https://doi.org/10.1145/3503161.3548027">[Paper]</a><a href="https://arxiv.org/abs/2111.14448">[arXiv]</a><a href="https://github.com/zcxu-eric/AVA-AVD">[Code]</a></div>
+        </div>
+      </article>
+      <article class="publication" data-date="2022-09">
+        <figure class="paper-figure"><a href="https://www.isca-archive.org/interspeech_2022/song22c_interspeech.pdf#page=2" aria-label="View original figure in paper"><img src="assets/kd.webp" alt="Teacher-student knowledge distillation framework" width="464" height="272" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://www.isca-archive.org/interspeech_2022/song22c_interspeech.html">Knowledge Distillation for In-Memory Keyword Spotting Model</a></div>
+          <p class="authors"><strong>Zeyang Song</strong>, Qi Liu, Qu Yang, Haizhou Li</p>
+          <p class="venue">Interspeech 2022 · <time class="date" datetime="2022-09">Sep 2022</time></p>
+          <div class="resources"><a href="https://www.isca-archive.org/interspeech_2022/song22c_interspeech.html">[Paper]</a></div>
+        </div>
+      </article>
+      <h3 class="year">2021</h3>
+      <article class="publication" data-date="2021-04">
+        <figure class="paper-figure"><a href="https://arxiv.org/pdf/2104.14965#page=4" aria-label="View original figure in paper"><img src="assets/uda.webp" alt="Two-stage unsupervised data augmentation framework" width="627" height="408" loading="lazy" decoding="async"></a></figure>
+        <div class="paper-details">
+          <div class="paper-title"><a href="https://arxiv.org/abs/2104.14965">Unsupervised Data Augmentation for Object Detection</a></div>
+          <p class="authors">Yichen Zhang, <strong>Zeyang Song</strong>, Wenbo Li</p>
+          <p class="venue">arXiv:2104.14965, 2021 · <time class="date" datetime="2021-04">Apr 2021</time></p>
+          <div class="resources"><a href="https://arxiv.org/abs/2104.14965">[Paper]</a></div>
+        </div>
+      </article>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="education">
+        <li><span class="date">2021–2026</span><div><strong>National University of Singapore</strong><small>Ph.D., graduated June 2026 · Supervisors: Prof. Haizhou Li and Prof. Mike Zheng Shou</small></div></li>
+        <li><span class="date">2021</span><div><strong>National University of Singapore</strong><small>M.Sc. in Computer Science</small></div></li>
+        <li><span class="date">2020</span><div><strong>Sichuan University</strong><small>B.Eng. in Computer Science and Technology</small></div></li>
+      </ul>
+    </section>
+  </main>
+  <footer>© 2026 Zeyang Song · <a href="#about">Back to top</a><details class="figure-credits"><summary>Figure credits</summary><p>Figures are excerpts from the cited papers. LIVoice-Simul: Fig. 2 from <a href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a> by Hao Guo, Wenqiang Liu, Zeyang Song et al., licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cropped for display.</p></details></footer>
+</div>
+</body>
+</html>
