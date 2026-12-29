@@ -7,244 +7,127 @@
 <meta name="author" content="Zeyang Song">
 <title>Zeyang Song | Academic Homepage</title>
 <link rel="canonical" href="https://pooookeman.github.io/">
-<meta name="theme-color" content="#f3f6ef">
+<meta name="theme-color" content="#fafbf7">
 <meta property="og:image" content="https://pooookeman.github.io/assets/avatar.webp">
-<style>
-:root{color-scheme:light;--ink:#233b36;--muted:#566b64;--link:#235b57;--accent:#41765f;--rule:#d6e2d9;--paper:#fffefa;--canvas:#f3f6ef;--soft:#eaf2e8;--sand:#f7eecb;--blue:#eaf2f6}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;overflow-wrap:break-word}
-a{color:var(--link);text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:.2em}
-a:focus-visible{outline:3px solid #39785f;outline-offset:3px}
-.skip{position:absolute;left:1rem;top:-5rem;padding:.65rem;background:white;border:1px solid var(--rule);z-index:10}
-.skip:focus{top:1rem}
-.wrapper{max-width:1060px;padding:0 32px;margin:32px auto;background:var(--paper);border:1px solid var(--rule);box-shadow:7px 7px 0 #e0e9dd}
-.site-header{padding:36px 0 0;border-bottom:1px solid var(--rule)}
-.identity{display:grid;grid-template-columns:minmax(0,1fr) 206px;align-items:center;gap:14px 40px;padding:4px 8px 22px 0;position:relative}
-.identity-copy{min-width:0;grid-row:1;grid-column:1;align-self:end}
-.eyebrow{font-size:.75rem;font-weight:650;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:8px;margin:0 0 10px}
-.pixel-mark{display:inline-block;width:7px;height:7px;background:#427c62;box-shadow:7px 0 #8dc3a2,0 7px #b5d8c1,7px 7px #e9ca85;margin-right:7px;vertical-align:middle;transform:translateY(-3px)}
-h1,h2,h3,p{margin-top:0}
-h1{font-size:clamp(2.35rem,5vw,3.25rem);font-weight:720;letter-spacing:-.045em;line-height:1.08;margin-bottom:9px;color:#183a32}
-.subtitle{font-size:1.12rem;color:var(--muted);margin-bottom:0}
-.avatar-frame{margin:0;position:relative;padding:5px;background:#fff;border:2px solid #6e9c79;box-shadow:6px 6px 0 #d9e8d4;align-self:center;grid-row:1/3;grid-column:2}
-.avatar-frame::before,.avatar-frame::after{content:"";position:absolute;width:10px;height:10px;z-index:1;background:var(--accent)}
-.avatar-frame::before{left:-4px;top:-4px}.avatar-frame::after{right:-4px;bottom:-4px;background:#cbad68}
-.avatar-frame img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-.profile-links{grid-column:1;grid-row:2;display:flex;align-self:start;flex-wrap:wrap;gap:7px;margin:0;font-size:.9rem;align-items:center}
-.profile-links a{font-weight:600;border:1px solid var(--rule);padding:5px 10px;background:#fff;border-radius:3px;line-height:1.45}
-.profile-links a.primary-link{background:var(--soft);border-color:#b9d2be;color:#285641}
-.profile-links a:hover{background:var(--sand);border-color:#d7c995;text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:.5rem 1.8rem;padding:9px 0 13px;font-size:.91rem}
-nav a{color:var(--muted);font-weight:600;padding:4px 0}
-nav a:hover{color:var(--link)}
-main{padding:3px 0 23px}
-section{margin:29px 0 35px;scroll-margin-top:18px}
-h2{display:flex;align-items:center;gap:10px;font-size:1.46rem;line-height:1.3;font-weight:700;letter-spacing:-.02em;padding-bottom:9px;margin-bottom:16px;border-bottom:1px solid var(--rule)}
-h2::before{content:"";width:9px;height:9px;flex:none;background:var(--accent);box-shadow:4px 4px 0 #c4d5be}
-.about-copy{max-width:940px}.about-copy p{margin-bottom:13px}
-.interests{display:flex;flex-wrap:wrap;gap:7px 10px;list-style:none;padding:0;margin:17px 0 0}
-.interests li{padding:4px 11px;background:var(--soft);border:1px solid #cfdfcf;border-left:3px solid #7fa68a;border-radius:2px;font-size:.88rem;color:#365e4b;font-weight:520}
-.interests li:nth-child(2){background:var(--blue);border-color:#d5e3e8;border-left-color:#7ba1b5;color:#315e6f}
-.interests li:nth-child(3){background:#faf2db;border-color:#e8dcb8;border-left-color:#cdab61;color:#665429}
-.year{display:flex;align-items:center;gap:11px;margin:25px 0 5px;color:var(--accent);font-weight:700;font-size:.94rem;letter-spacing:.04em;font-variant-numeric:tabular-nums}
-.year::after{content:"";height:1px;background:#e4ebe2;flex:1}
-.year:first-of-type{margin-top:16px}
-.publication{border-bottom:1px solid #e8eee5;padding:16px 0 18px;display:grid;grid-template-columns:224px minmax(0,1fr);gap:23px;align-items:start}
-.paper-figure{margin:0;width:100%;align-self:start}
-.paper-figure a{display:flex;align-items:center;justify-content:center;min-height:128px;height:142px;border:1px solid #cfdbd1;border-radius:3px;padding:8px;background:#fff;box-shadow:3px 3px 0 #ebf0e7}
-.paper-figure a:hover{border-color:var(--accent);box-shadow:3px 3px 0 #cbded0}
-.paper-figure img{display:block;max-width:100%;max-height:100%;object-fit:contain;width:auto;height:auto}
-.publication.no-figure{grid-template-columns:minmax(0,1fr)}.publication.no-figure .paper-details{margin-left:247px}
-.paper-title{font-size:1.06rem;font-weight:680;line-height:1.45;margin:0 0 5px}
-.authors{font-size:.93rem;line-height:1.55;margin:0 0 4px;color:#4a605a}
-.authors strong{color:var(--ink);font-weight:700}
-.corresponding-mark{color:var(--accent);font-weight:700}
-.venue{font-size:.91rem;font-style:italic;color:var(--muted);margin:0 0 8px}
-.date{font-size:.88rem;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
-.paper-details .date{display:inline;font-style:normal;font-size:inherit}
-.resources{display:flex;flex-wrap:wrap;gap:5px 7px;font-size:.82rem}
-.resources a{font-weight:600;padding:2px 8px;border:1px solid #dce7dd;background:#f3f7f0;border-radius:2px}
-.resources a:hover{border-color:#abc6ae;background:#e6f0e3;text-decoration:none}
-.resources a.code-link{color:#315e6f;background:#eff5f8;border-color:#d7e6ec}
-.intro-note{color:var(--muted);font-size:.9rem;margin:0 0 12px}
-.education{list-style:none;margin:0;padding:0}
-.education li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:11px 0}
-.education li+li{border-top:1px solid #e8eee5}
-.education strong{font-weight:650}.education small{display:block;font-size:.9rem;color:var(--muted)}
-footer{padding:16px 0 25px;border-top:1px solid var(--rule);color:var(--muted);font-size:.85rem}
-.figure-credits{margin-top:4px}.figure-credits summary{cursor:pointer;width:max-content}.figure-credits p{margin:5px 0 0}
-@media(max-width:760px){.wrapper{margin:14px 14px;padding:0 24px}.identity{gap:25px;grid-template-columns:minmax(0,1fr) 160px}.site-header{padding:28px 0 0}}
-@media(max-width:600px){
- .wrapper{margin:0;padding:0 20px;border:0;box-shadow:none}.site-header{padding:25px 0 0}.identity{grid-template-columns:minmax(0,1fr) 105px;gap:15px;padding:0 3px 19px 0}
- .avatar-frame{padding:3px;box-shadow:4px 4px 0 #d9e8d4;align-self:start;grid-row:1;grid-column:2}.avatar-frame::before,.avatar-frame::after{width:7px;height:7px}
- h1{font-size:2rem}.subtitle{font-size:.95rem;margin-bottom:12px}.eyebrow{font-size:.66rem;letter-spacing:.06em}
- .profile-links{gap:5px;font-size:.79rem;grid-column:1/-1;grid-row:2}.profile-links a{padding:4px 7px}
- nav{gap:.3rem 1.15rem}section{margin:24px 0 30px}h2{font-size:1.35rem}
- .publication{grid-template-columns:1fr;gap:11px;padding:16px 0}.paper-figure{max-width:300px}.paper-figure a{height:155px}.publication.no-figure .paper-details{margin-left:0}
- .date{white-space:normal}.year{margin-top:20px}.education li{grid-template-columns:1fr;gap:2px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{body{font-size:11pt;background:#fff}.wrapper{margin:0;padding:0;max-width:none;border:0;box-shadow:none}nav,.skip{display:none}.site-header{padding:0 0 10px}article,.education li{break-inside:avoid}a{color:inherit}}
-
-/* Handheld-inspired accents: original geometric terrain, pixel typography, and card frames. */
-@font-face{font-family:"Pixelify Sans";src:url("assets/pixelify-sans.ttf") format("truetype");font-style:normal;font-weight:400 700;font-display:swap}
-:root{--ink:#26392f;--muted:#506257;--link:#285b48;--accent:#43724e;--rule:#d2ddca;--paper:#fffdf4;--canvas:#dcebd5;--soft:#e5efdc;--sand:#f9eac1;--blue:#e1eef3;--outline:#45654d;--pixel-font:"Pixelify Sans","Courier New",monospace}
-body{background-color:var(--canvas);background-image:linear-gradient(45deg,#cde1c8 25%,transparent 25%,transparent 75%,#cde1c8 75%,#cde1c8),linear-gradient(45deg,#cde1c8 25%,transparent 25%,transparent 75%,#cde1c8 75%,#cde1c8);background-position:0 0,12px 12px;background-size:24px 24px}
-.wrapper{max-width:1080px;background:var(--paper);border:3px solid var(--outline);box-shadow:7px 7px 0 #acc8a3,12px 12px 0 #9ab594;border-radius:0;margin:28px auto;padding:0 28px}
-.site-header{padding:22px 0 0;border:0}
-.map-banner{position:relative;display:flex;align-items:center;justify-content:space-between;height:63px;padding:0 15px;background:#deebd4;border:2px solid var(--outline);box-shadow:3px 3px 0 #bdcdb2;overflow:hidden}
-.map-banner svg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
-.map-tag{position:relative;z-index:1;background:#fff8dc;border:2px solid #41664c;padding:4px 9px;box-shadow:3px 3px 0 #5f8465;color:#294b36;font:600 1rem/1.1 var(--pixel-font);letter-spacing:.075em}
-.map-dots{position:relative;z-index:1;display:flex;gap:5px;align-items:center;padding:8px;background:#f8efd3;border:2px solid #64836b;box-shadow:2px 2px 0 #86a786}
-.map-dots i{display:block;width:8px;height:8px;background:#84ac79;box-shadow:inset 2px 2px 0 #bbd6a2}
-.map-dots i:nth-child(2){background:#e5c776;box-shadow:inset 2px 2px 0 #fae5a5}.map-dots i:nth-child(3){background:#83afc0;box-shadow:inset 2px 2px 0 #b9d5df}
-.identity{margin-top:13px;border:2px solid var(--outline);box-shadow:4px 4px 0 #c5d8b9;background:linear-gradient(90deg,#fffdf2 0%,#fffdf2 66%,#f2f5e5 100%);padding:24px 24px 21px;grid-template-columns:minmax(0,1fr) 226px;gap:10px 26px;position:relative}
-.identity:before,.identity:after{content:"";position:absolute;width:7px;height:7px;background:#cfaa63;box-shadow:2px 2px 0 #526e4e;top:4px;left:4px}
-.identity:after{top:auto;left:auto;bottom:5px;right:5px;background:#90b5a0}
-.identity-copy{align-self:end}
-.eyebrow{font-family:var(--pixel-font);font-size:1.03rem;letter-spacing:.055em;color:#4b714e;margin-bottom:7px;text-transform:uppercase;gap:8px}
-.pixel-mark{width:8px;height:8px;box-shadow:8px 0 #91bf86,0 8px #c8dfa9,8px 8px #dcb365;margin-right:8px}
-h1{font:700 clamp(2.65rem,5.5vw,4.15rem)/1.02 var(--pixel-font);letter-spacing:-.045em;color:#294935;text-shadow:2px 2px #dce8c9;margin:0 0 11px}
-.subtitle{font-size:1.12rem;line-height:1.45;color:#435c48;font-weight:600}
-.avatar-frame{border:3px solid #405f46;background:#fdf7dc;padding:5px;box-shadow:5px 5px 0 #b0c6a4;outline:2px solid #cfdda9;outline-offset:-6px}
-.avatar-frame::before,.avatar-frame::after{width:12px;height:12px;outline:2px solid #405f46;top:-5px;left:-5px;background:#87aa73}
-.avatar-frame::after{top:auto;left:auto;right:-5px;bottom:-5px;background:#dbb768}
-.profile-links{gap:6px}
-.profile-links a{border:1.5px solid #9cad92;background:#fafbee;color:#30523b;padding:6px 11px;border-radius:0;box-shadow:2px 2px 0 #d5e0c7;font-size:.89rem}
-.profile-links a.primary-link{background:#dceabc;border-color:#6f936e;box-shadow:2px 2px 0 #a9c59c;color:#29482f}
-.profile-links a:hover{background:#f8e6ac;box-shadow:2px 2px 0 #d5b868;transform:translate(-1px,-1px)}
-nav{position:relative;display:flex;gap:9px;margin-top:16px;padding:0 0 14px;border-bottom:3px solid #91aa82}
-nav a{display:inline-flex;gap:7px;align-items:center;font:600 1.08rem/1.2 var(--pixel-font);padding:8px 15px;color:#34513c;background:#e7efdb;border:2px solid #75966d;box-shadow:3px 3px 0 #b7caa9}
-nav a:hover{background:#faedc2;text-decoration:none;color:#34513c;border-color:#b6a56c}
-nav a:first-child{background:#d5e7bb}
-.menu-icon{width:13px;height:13px;flex:none;shape-rendering:crispEdges;color:#486a4c}
-main{padding:9px 0 20px}
-section{margin:24px 0 32px}
-h2{font:650 1.8rem/1.15 var(--pixel-font);letter-spacing:.01em;gap:11px;padding:9px 0 9px 10px;border-bottom:2px solid #9cba8f;border-left:5px solid #7da367;background:linear-gradient(90deg,#e4edce,#fffdf4 84%);color:#304f38}
-h2::before{display:none}
-.section-icon{width:20px;height:20px;flex:none;color:#49724e;shape-rendering:crispEdges}
-.about-copy{padding:5px 3px 0}
-.interests{gap:9px;margin:14px 0 0}
-.interests li{display:flex;align-items:center;gap:7px;border:1.5px solid #92b18a;border-left:4px solid #719864;border-radius:0;padding:6px 10px;background:#e9f1d9;box-shadow:2px 2px 0 #d4e3c7;font-weight:600}
-.interests li:nth-child(2){background:#e3edf4;border-color:#a6bfd0;border-left-color:#7ba4b5;color:#35586b;box-shadow:2px 2px 0 #c5d9e2}
-.interests li:nth-child(3){background:#faeec7;border-color:#d3c18b;border-left-color:#bd9c4f;color:#64512a;box-shadow:2px 2px 0 #e9dcb5}
-.skill-icon{width:16px;height:16px;shape-rendering:crispEdges;flex:none}
-.year{font:600 1.13rem/1.15 var(--pixel-font);gap:7px;margin:24px 0 11px;color:#35523a;letter-spacing:0}
-.year::before{content:"";width:10px;height:10px;background:#729b64;box-shadow:3px 3px 0 #dbe5c8;margin-right:3px}
-.year::after{height:3px;background:repeating-linear-gradient(90deg,#b8cba8 0 8px,transparent 8px 13px)}
-.publication{border:1.5px solid #d6ddce;border-left:3px solid #a5bc98;background:#fffef8;margin:0 0 10px;padding:13px 15px;box-shadow:3px 3px 0 #edf0e3;gap:21px;align-items:center}
-.publication:first-of-type{border:2px solid #83a577;border-left:5px solid #74a26a;background:#fffff6;box-shadow:4px 4px 0 #d9e5cb}
-.publication:last-of-type{border-bottom:1.5px solid #d6ddce}
-.paper-figure a{border-radius:0;border:1.5px solid #afc2a6;box-shadow:3px 3px 0 #e2ebd8}
-.paper-title{font-size:1.055rem;color:#284936}
-.latest-label{display:inline-flex;align-items:center;gap:5px;color:#4b693c;background:#e6eab5;border:1px solid #a5b175;padding:1px 7px;margin-bottom:4px;font:600 .88rem/1.25 var(--pixel-font);letter-spacing:.035em}
-.latest-label::before{content:"";width:6px;height:6px;background:#88a15c;box-shadow:2px 2px 0 #d5df99}
-.resources a{border-radius:0;border-color:#a7bda0;background:#edf3e4;box-shadow:2px 2px 0 #dce6d4;font-size:.81rem;padding:2px 8px}
-.resources a.code-link{background:#e9f2f7;border-color:#a8c2cf;box-shadow:2px 2px 0 #d5e3e9}
-.education li{border-left:3px solid #b6c7a3;padding-left:12px}.education li+li{border-top:1px dashed #cfdbc4}
-footer{border-top:3px solid #8dac7a;padding-top:14px;position:relative}
-footer::before{content:"";display:block;position:absolute;right:0;top:-7px;width:12px;height:12px;background:#8dac7a;box-shadow:-14px 0 #d4cb90,-28px 0 #91b5af}
-@media(max-width:760px){.wrapper{margin:12px 14px;padding:0 19px;box-shadow:5px 5px 0 #acc8a3}.identity{grid-template-columns:minmax(0,1fr) 170px;padding:18px 16px;gap:10px 16px}.map-banner{height:51px}h1{font-size:3.3rem}.publication{grid-template-columns:185px minmax(0,1fr)}}
-@media(max-width:600px){body{background:var(--paper)}.wrapper{margin:0;max-width:none;border:0;box-shadow:none;padding:0 15px}.site-header{padding-top:12px}.map-banner{height:46px;padding:0 9px}.map-tag{font-size:.84rem;padding:3px 6px}.map-dots{padding:5px;gap:3px}.map-dots i{width:6px;height:6px}.identity{grid-template-columns:minmax(0,1fr) 105px;padding:13px 10px;gap:12px 11px}.identity-copy{align-self:center}.avatar-frame{border:2px solid #405f46;padding:3px;box-shadow:3px 3px 0 #b0c6a4}.avatar-frame::before,.avatar-frame::after{width:7px;height:7px}.eyebrow{font-size:.77rem;gap:4px}.pixel-mark{transform:scale(.8) translateY(-3px)}h1{font-size:clamp(1.95rem,8.3vw,2.75rem);margin-bottom:6px}.subtitle{font-size:.91rem;line-height:1.4}.profile-links{grid-column:1/-1;gap:5px}.profile-links a{font-size:.77rem;padding:4px 7px}.identity:before,.identity:after{width:5px;height:5px}nav{gap:7px;margin-top:11px;padding-bottom:12px}nav a{font-size:.93rem;padding:6px 9px;gap:4px}h2{font-size:1.5rem;padding:8px 0 8px 8px}.section-icon{width:17px;height:17px}.interests{gap:7px}.interests li{font-size:.82rem;padding:5px 8px}.publication{grid-template-columns:1fr;padding:12px;gap:13px}.paper-figure{max-width:100%}.paper-figure a{height:155px}.year{margin:19px 0 9px}}
-@media print{body{background:#fff}.wrapper{border:0;box-shadow:none}.map-banner{display:none}.identity{border:0;box-shadow:none;background:white}.publication,.paper-figure a{box-shadow:none}h1,h2,.year{font-family:Arial,sans-serif;text-shadow:none}.publication:first-of-type{box-shadow:none}}
-
-/* Restrained two-tone palette: readable identity, pixel accents around the content. */
-:root{--ink:#29382f;--muted:#68736a;--link:#3d6650;--accent:#5c8066;--rule:#d7ded3;--paper:#fcfbf6;--canvas:#ebefe7;--soft:#edf1e5;--outline:#738b75}
-body{background-color:var(--canvas);background-image:linear-gradient(45deg,#e2e8df 25%,transparent 25%,transparent 75%,#e2e8df 75%,#e2e8df),linear-gradient(45deg,#e2e8df 25%,transparent 25%,transparent 75%,#e2e8df 75%,#e2e8df)}
-.wrapper{border-color:#6c8570;box-shadow:6px 6px 0 #d1ded0,10px 10px 0 #c1cfc0}
-.map-banner{background:#e6ece1;border-color:#7c9480;box-shadow:3px 3px 0 #d3ded0}
-.map-tag{background:#f7f8f0;border-color:#718b74;color:#405d47;box-shadow:2px 2px 0 #9daf9c}
-.map-dots{background:#f5f7ee;border-color:#9bad99;box-shadow:2px 2px 0 #c2d0be}
-.map-dots i,.map-dots i:nth-child(2),.map-dots i:nth-child(3){background:#90ab91;box-shadow:inset 2px 2px 0 #c6d5be}
-.identity{background:#fdfcf7;border-color:#7b927c;box-shadow:4px 4px 0 #dce5d5}
-.identity:before,.identity:after{background:#98b09a;box-shadow:2px 2px 0 #c8d7c4}
-.eyebrow{color:#597762}
-.pixel-mark{background:#7b9a7e;box-shadow:8px 0 #aabfa7,0 8px #c9d7c4,8px 8px #dbe5d6}
-h1{font:690 clamp(2.4rem,5vw,3.55rem)/1.1 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.045em;color:#263b30;text-shadow:none;margin-bottom:9px}
-.subtitle{color:#58685c;font-weight:500}
-.avatar-frame{border-color:#58755e;background:#f7f8f0;box-shadow:5px 5px 0 #d3dfcc;outline-color:#c0d0b9}
-.avatar-frame::before,.avatar-frame::after{background:#a0b59a;outline-color:#66846b}
-.profile-links a,.profile-links a.primary-link{background:#f4f6ef;border-color:#aabbaa;color:#3b5c45;box-shadow:2px 2px 0 #e0e8dc}
-.profile-links a.primary-link{background:#e3ebdc;border-color:#96b096;box-shadow:2px 2px 0 #d1dfca}
-.profile-links a:hover{background:#dce8d6;box-shadow:2px 2px 0 #c6d8be}
-nav{border-color:#a7bda4}nav a,nav a:first-child{color:#3b5b46;background:#e8eee2;border-color:#91a990;box-shadow:2px 2px 0 #d1ddcc}
-nav a:hover{background:#dae7d5;border-color:#7d9f80}
-h2{background:linear-gradient(90deg,#e8eee2,#fcfbf6 86%);border-color:#a8bca3;border-left-color:#8ba88c;color:#3a5a45}
-.section-icon,.menu-icon{color:#63886a}
-.interests li,.interests li:nth-child(2),.interests li:nth-child(3){color:#43614a;background:#eef2e8;border-color:#b7c7b3;border-left-color:#91ad90;box-shadow:2px 2px 0 #dde7d7}
-.year{color:#52765a}.year::before{background:#8aa78c;box-shadow:3px 3px 0 #dde5d6}.year::after{background:repeating-linear-gradient(90deg,#c3d0bd 0 8px,transparent 8px 13px)}
-.publication{border-color:#d9e1d6;border-left-color:#b8cbb4;background:#fdfdfa;box-shadow:3px 3px 0 #eaf0e5}
-.publication:first-of-type{border-color:#9ab49a;border-left-color:#8da98c;background:#fcfdf8;box-shadow:3px 3px 0 #e1e9dc}
-.latest-label{color:#4f7355;background:#e8efdf;border-color:#adbfaa}
-.latest-label::before{background:#88a789;box-shadow:2px 2px 0 #ceddc6}
-.paper-figure a{border-color:#b7c9b5;box-shadow:2px 2px 0 #e3eae0}
-.resources a,.resources a.code-link{color:#43674e;background:#eef3e9;border-color:#b7c8b3;box-shadow:2px 2px 0 #e0e9dc}
-.resources a:hover,.resources a.code-link:hover{background:#dce8d7;border-color:#a0bda0}
-footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0 #b5cbb3,-28px 0 #d7e2d2}
-@media(max-width:760px){.wrapper{box-shadow:4px 4px 0 #d1ded0}h1{font-size:2.9rem}}
-@media(max-width:600px){body{background:var(--paper)}.wrapper{box-shadow:none}h1{font-size:clamp(1.85rem,7.8vw,2.45rem);margin-bottom:6px}.avatar-frame{box-shadow:3px 3px 0 #d3dfcc}}
-@media print{.wrapper,.identity,.publication,.publication:first-of-type,.paper-figure a{box-shadow:none}h1{font-family:Arial,sans-serif}}
-
-.award-label{display:flex;align-items:center;flex-wrap:wrap;gap:5px;color:#456b4d;background:#e6eddf;border-left:3px solid #91ad90;width:fit-content;padding:4px 8px;margin:4px 0 9px;font-size:.85rem;line-height:1.4}.award-label svg{flex:none}.award-label strong{font-weight:700}
-
-.profile-links a.email-link{display:inline-flex;align-items:center;gap:6px}.email-link svg{flex:none;color:var(--accent)}
-</style>
+<link rel="icon" href="assets/sprout.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>
+  try {
+    if (localStorage.getItem('theme') === 'night') document.documentElement.dataset.theme = 'night'
+  } catch {}
+</script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrapper">
   <header class="site-header">
-    <div class="map-banner" aria-hidden="true">
-<svg viewBox="0 0 240 15" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
-<rect width="240" height="15" fill="#e2eae0"/>
-<path d="M0 8h10V5h11V3h13V5h8v3h14V6h13V4h14v2h10v2h23V5h9V3h15v2h12v3h17V6h13V3h14v2h14v3h19v-3h21v10H0Z" fill="#b1c6af"/>
-<path d="M0 10h18V8h12V7h13v2h12v1h22V8h15V7h12v2h20v1h12V8h10V6h15v2h11v2h21V8h12V6h18v2h17v7H0Z" fill="#8caa8d"/>
-<rect y="12" width="240" height="3" fill="#cbdac2"/>
-<path d="M0 13h39v-1h14v1h30v-1h16v1h44v-1h13v1h39v-1h12v1h33v2H0Z" fill="#dce2cc"/>
-<path d="M185 11h12v-1h11v1h11v4h-34Z" fill="#a2bdaa"/><path d="M190 12h9v1h-9zm14 1h10v1h-10z" fill="#d1e0cd"/>
-<g fill="#f1f4ea"><path d="M7 2h3v-1h7v1h4v2H7Z"/><path d="M103 1h5v-1h10v1h4v2h-19Z"/><path d="M206 2h4v-1h9v1h4v2h-17Z"/></g>
-<g fill="#80a184"><path d="M35 11h1V9h1v2h1v1h-3Z"/><path d="M68 12h1v-2h1v2h1v1h-3Z"/><path d="M112 11h1V9h1v2h1v1h-3Z"/><path d="M174 11h1V9h1v2h1v1h-3Z"/><path d="M234 12h1v-2h1v2h1v1h-3Z"/></g>
-<g fill="#dfe7d6"><rect x="51" y="9" width="2" height="2"/><rect x="151" y="10" width="2" height="2"/><rect x="228" y="10" width="2" height="2"/></g>
-</svg><span class="map-tag">RESEARCH ARCHIVE</span><span class="map-dots"><i></i><i></i><i></i></span></div>
+    <div class="topbar">
+      <a href="#top" aria-label="Zeyang Song, home" class="home"><img src="assets/sprout.svg" width="34" height="34" alt=""></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+      </nav>
+      <span class="local" hidden>Singapore <time></time></span>
+      <button class="theme" type="button" hidden aria-label="Night mode">
+        <svg class="moon" viewBox="0 0 20 20" aria-hidden="true">
+          <path fill="currentColor" d="M7 2h4v2H9v6h2v2h2v1h4v-1h2v3h-2v2h-3v1H7v-1H5v-2H3v-3H2V8h1V6h2V4h2z"/>
+          <path fill="#eba13a" d="M15 2h1v2h2v1h-2v2h-1V5h-2V4h2z"/>
+        </svg>
+        <svg class="sun" viewBox="0 0 20 20" fill="#ffd26c" aria-hidden="true"><path d="M9 0h2v3H9zM9 17h2v3H9zM0 9h3v2H0zm17 0h3v2h-3zM3 3h2v2H3zm12 0h2v2h-2zM3 15h2v2H3zm12 0h2v2h-2zM8 5h4v1h2v2h1v4h-1v2h-2v1H8v-1H6v-2H5V8h1V6h2z"/></svg>
+      </button>
+    </div>
     <div class="identity">
       <div class="identity-copy">
-        <p class="eyebrow"><span class="pixel-mark" aria-hidden="true"></span> Research · Singapore</p>
         <h1>Zeyang Song</h1>
-        <p class="subtitle">Senior Researcher, Tencent Singapore</p>
+        <p class="subtitle">Senior Researcher at <strong>Tencent Singapore</strong></p>
       </div>
-      <figure class="avatar-frame"><img src="assets/avatar.webp" width="768" height="765" alt="My pixel-art avatar, beside a blue creature in a retro game town." fetchpriority="high" decoding="async"></figure>
-      <div class="profile-links" aria-label="Contact and research profiles">
-      <a class="email-link" href="mailto:zeyang_song@u.nus.edu"><svg viewBox="0 0 16 12" width="16" height="12" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path fill-rule="evenodd" d="M0 0h16v12H0zM2 2v8h12V2h-1v1h-2v2H9v2H7V5H5V3H3V2zm2 0h8v1h-2v2H6V3H4z"/></svg><span>zeyang_song@u.nus.edu</span></a>
-      <a class="primary-link" href="https://scholar.google.com/citations?user=iTf0gegAAAAJ&amp;hl=zh-CN">Google Scholar</a>
-      <a class="primary-link" href="https://sg.linkedin.com/in/zeyang-song-621455244">LinkedIn</a>
+      <figure class="avatar-frame"><div><img src="assets/avatar.webp" width="768" height="765" alt="My pixel avatar and a little blue companion on a village path." fetchpriority="high"></div></figure>
+      <div class="profile-links" role="group" aria-label="Contact and research profiles">
+        <a href="mailto:zeyang_song@u.nus.edu"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M0 2h16v12H0zM2 4v1h2v2h2v1h4V7h2V5h2V4zm0 3v5h12V7h-2v2h-2v1H6V9H4V7z"/></svg>zeyang_song@u.nus.edu</a>
+        <a href="https://scholar.google.com/citations?user=iTf0gegAAAAJ&amp;hl=zh-CN"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v1h2v1h2v1h2v1h1v2h-2v1h-2v1h-2v1H6V9H4V8H2V7H0V5h1V4h2V3h2V2h2zM3 9h1v1h2v1h4v-1h2V9h1v4h-2v1H5v-1H3zm11-1h2v6h-2z"/></svg>Google Scholar</a>
+        <a href="https://sg.linkedin.com/in/zeyang-song-621455244"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M0 0h16v16H0zM2 2v3h3V2zm0 4v8h3V6zm5 0v8h2V9h1V8h2v6h2V8h-1V7h-1V6h-2v1H9V6z"/></svg>LinkedIn</a>
       </div>
     </div>
-    <nav aria-label="Main navigation">
-      <a href="#about"><svg class="menu-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 1h6v2h2v5h-2v2H5V8H3V3h2zM4 11h8v2h2v3H2v-3h2z"/></svg>About</a><a href="#publications"><svg class="menu-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2h6v1h2V2h6v12H9v1H7v-1H1zM3 4v8h4V4zm6 0v8h4V4zM4 5h2v1H4zm6 0h2v1h-2z"/></svg>Publications</a><a href="#education"><svg class="menu-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1h2v1h2v1h2v1h2v2h-2v1h-2v1H4V7H2V6H0V4h2V3h2V2h2V1zM3 9h2v1h6V9h2v4h-2v1H5v-1H3zM14 7h1v6h-1z"/></svg>Education</a>
-    </nav>
   </header>
   <main id="main">
     <section id="about">
-      <h2><svg class="section-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 1h6v2h2v5h-2v2H5V8H3V3h2zM4 11h8v2h2v3H2v-3h2z"/></svg>About</h2>
+      <h2><svg class="section-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="#284f4a" d="M4 0h9v1h1v14H3v-1H2V2h1V1h1z"/><path fill="#78c695" d="M5 1h8v10H5z"/><path fill="#469578" d="M3 2h2v9H3z"/><path fill="#fffbdf" d="M4 12h9v2H4zM7 3h4v3H7z"/><path fill="#e3934b" d="M9 12h2v4H9z"/></svg>About</h2>
       <div class="about-copy">
-        <p>I work on speech and audio intelligence, with a focus on building natural, efficient and responsive speech systems. My research spans speech large language models, real-time simultaneous speech-to-speech translation, controllable speech synthesis, and brain-inspired computing.</p>
-        <p>I received my Ph.D. from the National University of Singapore (NUS) in June 2026 under the supervision of Prof. <a href="https://www.colips.org/~eleliha/">Haizhou Li</a> and Prof. Mike Zheng Shou. I then joined Tencent Singapore as a Senior Researcher. My earlier work explores efficient speech processing with spiking neural networks.</p>
+        <p>I build speech systems that respond quickly, sound natural, and run efficiently. My research spans speech large language models, simultaneous speech-to-speech translation, controllable speech synthesis, and brain-inspired computing.</p>
+        <p>I received my Ph.D. from the National University of Singapore (NUS) in June 2026, advised by Prof. <a href="https://www.colips.org/~eleliha/">Haizhou Li</a> and Prof. Mike Zheng Shou. I then joined Tencent Singapore. My earlier work focused on efficient speech processing with spiking neural networks.</p>
       </div>
       <ul class="interests" aria-label="Research interests">
         <li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 6h2v4H1zm3-3h2v10H4zm3 2h2v6H7zm3-4h2v14h-2zm3 5h2v4h-2z"/></svg>Speech LLMs</li><li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 3h9V1h2v2h2v2h-2v2h-2V5H1zm14 8H6v2H4v-2H2V9h2V7h2v2h9z"/></svg>Simultaneous Speech Translation</li><li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 7h2V5h2V3h2V1h2v14H7v-2H5v-2H3V9H1zm10-3h2v2h1v4h-1v2h-2v-2h1V6h-1z"/></svg>Speech Synthesis</li><li><svg class="skill-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 2h4v4H2zm8 0h4v4h-4zM6 7h4v3H6zm-4 3h4v4H2zm8 0h4v4h-4zM6 3h4v1H6zM3 6h1v4H3zm9 0h1v4h-1zM6 12h4v1H6z"/></svg>Neuromorphic Computing</li>
       </ul>
+      <div class="pastimes">
+        <div>
+          <h3>Off the clock</h3>
+          <ul>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path fill="#4c6a36" d="M5 1h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1H5v-1H3v-1H2v-2H1V5h1V3h1V2h2z"/>
+              <path fill="#cede49" d="M5 2h6v1h2v2h1v6h-1v2h-2v1H5v-1H3v-2H2V5h1V3h2z"/>
+              <path fill="#91b63a" d="M13 7h1v4h-1v2h-2v1H5v-1h4v-1h2v-1h1V9h1z"/>
+              <path fill="#fffde9" d="M7 2h1v3H7v2H5v1H2V7h3V6h1V5h1zm1 12v-3h1V9h2V8h3v1h-3v1h-1v1H9v3z"/>
+            </svg>Tennis</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path fill="#64392e" d="M5 1h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1H5v-1H3v-1H2v-2H1V5h1V3h1V2h2z"/>
+              <path fill="#f28b40" d="M5 2h6v1h2v2h1v6h-1v2h-2v1H5v-1H3v-2H2V5h1V3h2z"/>
+              <path fill="#cd572e" d="M13 6h1v5h-1v2h-2v1H5v-1h4v-1h2v-1h1V8h1z"/>
+              <path fill="#63382c" d="M7 2h1v12H7zM2 7h12v1H2zm1-4h1v1h1v2h1v4H5v2H4v1H3v-2h1V9h1V6H4V5H3zm9 0h1v2h-1v1h-1v3h1v2h1v2h-1v-1h-1v-2h-1V5h1V4h1z"/>
+            </svg>Basketball</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Games I’m playing</h3>
+          <ul>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path fill="#632e43" d="M7 0h2v1h2v1h2v1h2v10h-2v1h-2v1H9v1H7v-1H5v-1H3v-1H1V3h2V2h2V1h2z"/>
+              <path fill="#ad3f57" d="M7 1h2v1h2v1h2v1h1v8h-2v1h-2v1H6v-1H4v-1H2V4h1V3h2V2h2z"/>
+              <path fill="#ec7658" d="M7 2h2v2h1v2H6V4h1zM2 5h3v2H4v2H3v2H2z"/>
+              <path fill="#ffd690" d="M7 1h2v2h1v2h4v1h-3v2h1v2h1v1h1v1h-4v1H9v1H7v-1H6v-1H2v-1h1v-1h1V8h1V6H2V5h4V3h1zm0 3v2H6v2H5v2h6V8h-1V6H9V4z"/>
+            </svg>Baldur’s Gate 3</li>
+            <li><svg viewBox="0 0 18 16" aria-hidden="true">
+              <path fill="#333558" d="M0 10h2V8h2V6h2V5h2V4h2V1h4v2h-1v1h2v1h1v1h1v5h-1v2h-2v1H7v-1H5v-1H0z"/>
+              <path fill="#527bd4" d="M2 10h1V9h2V7h2V6h2V5h5v1h1v1h1v4h-1v1h-2v1H8v-1H6v-1H2zm9-8h2v1h-1v2h-1z"/>
+              <path fill="#83d1fc" d="M5 8h2V7h2V6h4v1h-3v1H7v1H5z"/>
+              <path fill="#282c58" d="M7 9h2v2H7zm3-1h2v2h-2zm3-1h2v2h-2zm-1 4h2v1h-2z"/>
+            </svg>The Legend of Zelda: Ocarina of Time</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path fill="#52443c" d="M1 5h14v10H1z"/><path fill="#c68b58" d="M2 6h12v8H2z"/>
+              <path fill="#915239" d="M3 11h2v1H3zm3 2h1v1H6zm4-3h2v2h-2zm2 3h2v1h-2z"/>
+              <path fill="#346044" d="M1 4h5V3H5V1h3v2h1V2h3v2h3v5h-3V8h-2v2H7V8H5v1H1z"/>
+              <path fill="#6bb950" d="M2 5h12v3h-2V7H9v2H8V7H4v1H2zM6 2h1v1H6zm3 1h2v1H9z"/><path fill="#c3e776" d="M2 5h12v1H2z"/>
+            </svg>Pokémon Pokopia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tabletop">
+        <p>I love the moment in a tabletop RPG when someone asks, “Wait, can I try something?” Someday I’d like to build game worlds that give players that same freedom.</p>
+        <button class="roll" type="button" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#24364c" d="M10 0h4v1h2v1h2v1h2v1h2v2h1v12h-1v1h-2v1h-2v1h-2v1h-2v1h-4v-1H8v-1H6v-1H4v-1H2v-1H1V6h1V4h2V3h2V2h2V1h2z"/>
+            <path fill="#5b81bd" d="M10 2h4v1h2v1h2v1h2v1h1v11h-2v1h-2v1h-2v1h-2v1h-2v-1H9v-1H7v-1H5v-1H3V6h1V5h2V4h2V3h2z"/>
+            <path fill="#9edff9" d="M10 2h1v2h-1v2H9v2H8V7H6V6H4V5h2V4h2V3h2zM3 7h2v1h2v2H6v2H5v2H4v2H3z"/>
+            <path fill="#364e8e" d="M13 2h1v1h2v1h2v1h2v1h-2v1h-2v1h-1V6h-1V4h-1zM4 17h6v2h1v2H9v-1H7v-1H5v-1H4zm10 0h6v1h-1v1h-2v1h-2v1h-2v-2h1z"/>
+            <path fill="#e0f5ff" d="M11 2h2v3h1v2h1v2h1V8h2V7h2V6h1v2h-2v1h-2v2h1v2h1v2h1v1h-7v3h-2v-3H4v-1h1v-2h1v-2h1V9H5V8H3V6h1v1h2v1h2v1h1V7h1V5h1zm0 5v2h-1v2H9v2H8v1h8v-1h-1v-2h-1V9h-1V7z"/>
+          </svg>
+          Roll a d20
+        </button>
+        <output class="encounter" aria-live="polite" aria-atomic="true"></output>
+      </div>
     </section>
     <section id="publications">
-      <h2><svg class="section-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2h6v1h2V2h6v12H9v1H7v-1H1zM3 4v8h4V4zm6 0v8h4V4zM4 5h2v1H4zm6 0h2v1h-2z"/></svg>Publications</h2>
-      <p class="intro-note">Selected publications in reverse chronological order. My name is highlighted in bold; <span class="corresponding-mark">†</span> indicates my corresponding authorship.</p>
-      <h3 class="year">2026</h3>
+      <div class="pub-header">
+        <h2><svg class="section-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="#334e69" d="M0 2h6v1h4V2h6v12h-6v1H6v-1H0z"/><path fill="#73a8d6" d="M1 3h5v1h4V3h5v10H9v1H7v-1H1z"/><path fill="#fff9db" d="M2 1h4v1h1v10H6v-1H2zm12 0h-4v1H9v10h1v-1h4z"/><path fill="#df8358" d="M11 1h2v5h-2z"/></svg>Publications</h2>
+        <nav aria-label="Jump to publication year" class="years"><a href="#year-2026">2026</a><a href="#year-2025">2025</a><a href="#year-2024">2024</a><a href="#year-2022">2022</a><a href="#year-2021">2021</a></nav>
+      </div>
+      <p class="intro-note">Selected publications, newest first. <span class="corresponding-mark">†</span> indicates co-corresponding authorship.</p>
+      <h3 class="year" id="year-2026">2026</h3>
       <article class="publication" data-date="2026-12">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2612.26159#page=5" aria-label="View original figure in paper"><img src="assets/livoice.webp" alt="Unified streaming Thinker–Talker architecture" width="859" height="525" loading="eager" decoding="async"></a></figure>
         <div class="paper-details">
-          <span class="latest-label">LATEST</span>
-          <div class="paper-title"><a href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a></div>
+          <h4 class="paper-title"><a href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a></h4>
           <p class="authors">Hao Guo, Wenqiang Liu, <strong>Zeyang Song</strong>, Haoming Li, Yangjing Zhou, et al.</p>
           <p class="venue">arXiv:2612.26159, 2026 · <time class="date" datetime="2026-12">Dec 2026</time></p>
           <div class="resources"><a href="https://arxiv.org/abs/2612.26159">Paper</a><a class="code-link" href="https://github.com/Tencent/LIVoice-Simul">Code</a><a class="code-link" href="https://huggingface.co/tencent/LIVoice-Simul-4B">Model</a></div>
@@ -253,7 +136,7 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2026-10">
         <figure class="paper-figure"><a href="https://aclanthology.org/2026.emnlp-main.1229.pdf#page=2" aria-label="View original figure in paper"><img src="assets/loop.webp" alt="Closed-loop TTS with filter, judge and refiner stages" width="848" height="342" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://aclanthology.org/2026.emnlp-main.1229/">Diagnose, Then Refine: A Closed-Loop TTS System with AudioLLM-Guided Correction (LoopTTS)</a></div>
+          <h4 class="paper-title"><a href="https://aclanthology.org/2026.emnlp-main.1229/">Diagnose, Then Refine: A Closed-Loop TTS System with AudioLLM-Guided Correction (LoopTTS)</a></h4>
           <p class="authors"><strong>Zeyang Song</strong>, Tianchi Liu, Tianrui Wang, Chenglin Xu, Yiwen Guo, Haizhou Li</p>
           <p class="venue">EMNLP 2026 (Main Conference) · <time class="date" datetime="2026-10">Oct 2026</time></p>
           <p class="award-label"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h10v1h3v5h-2v2h-3v2H9v2h3v2H4v-2h3v-2H5V9H2V7H0V2h3zm0 3H2v2h1zm10 0v2h1V4z"/></svg><strong>Best Paper Award</strong><span>· Nanyang Speech Technology Forum 2026</span></p>
@@ -263,7 +146,7 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2026-10">
         <figure class="paper-figure"><a href="https://aclanthology.org/2026.emnlp-main.736.pdf#page=5" aria-label="View original figure in paper"><img src="assets/emotra.webp" alt="EmoTra-TTS model overview" width="894" height="545" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://aclanthology.org/2026.emnlp-main.736/">EmoTra-TTS: Smooth Intra-Utterance Emotion Transitions for Speech Synthesis</a></div>
+          <h4 class="paper-title"><a href="https://aclanthology.org/2026.emnlp-main.736/">EmoTra-TTS: Smooth Intra-Utterance Emotion Transitions for Speech Synthesis</a></h4>
           <p class="authors">Tianchi Liu, <strong>Zeyang Song</strong><sup class="corresponding-mark" title="Co-corresponding author" aria-label="Co-corresponding author">†</sup>, Tianrui Wang, Zhipeng Li, Chenglin Xu, Yiwen Guo</p>
           <p class="venue">EMNLP 2026 (Main Conference) · <time class="date" datetime="2026-10">Oct 2026</time></p>
           <div class="resources"><a href="https://aclanthology.org/2026.emnlp-main.736/">Paper</a><a class="code-link" href="https://github.com/Liu-Tianchi/EmoTra-TTS">Code</a><a class="code-link" href="https://liu-tianchi.github.io/EmoTra_DemoPage/">Demo</a></div>
@@ -272,7 +155,7 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2026-09">
         <figure class="paper-figure"><a href="https://www.isca-archive.org/interspeech_2026/lin26j_interspeech.pdf#page=2" aria-label="View original figure in paper"><img src="assets/first.webp" alt="First-to-Spike early-exit framework" width="451" height="425" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://www.isca-archive.org/interspeech_2026/lin26j_interspeech.html">First-to-Spike: An Early-Exit Framework for Rapid and Energy-Efficient Spiking Neural Networks</a></div>
+          <h4 class="paper-title"><a href="https://www.isca-archive.org/interspeech_2026/lin26j_interspeech.html">First-to-Spike: An Early-Exit Framework for Rapid and Energy-Efficient Spiking Neural Networks</a></h4>
           <p class="authors">Zheyuan Lin, Sirui Li, <strong>Zeyang Song</strong>, Zhiqi Zhang, Siqi Cai, Haizhou Li</p>
           <p class="venue">Interspeech 2026 · <time class="date" datetime="2026-09">Sep 2026</time></p>
           <div class="resources"><a href="https://www.isca-archive.org/interspeech_2026/lin26j_interspeech.html">Paper</a><a class="code-link" href="https://github.com/PatrickZLin/F2S">Code</a></div>
@@ -281,7 +164,7 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2026-07">
         <figure class="paper-figure"><a href="https://www.sciencedirect.com/science/article/pii/S0893608026008294" aria-label="View original figure in paper"><img src="assets/mtrev.webp" alt="Comparison of reversible training architectures" width="696" height="287" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://doi.org/10.1016/j.neunet.2026.109370">MT-RevSNN: Memory and Time Efficient Reversible Framework for Hierarchical Spiking Transformer</a></div>
+          <h4 class="paper-title"><a href="https://doi.org/10.1016/j.neunet.2026.109370">MT-RevSNN: Memory and Time Efficient Reversible Framework for Hierarchical Spiking Transformer</a></h4>
           <p class="authors">Sirui Li, <strong>Zeyang Song</strong><sup class="corresponding-mark" title="Co-corresponding author" aria-label="Co-corresponding author">†</sup>, Xueyi Zhang, Shaochen Zhang, Zheyuan Lin, Siqi Cai, Haizhou Li</p>
           <p class="venue">Neural Networks, published online July 2026 (January 2027 issue) · <time class="date" datetime="2026-07">Jul 2026</time></p>
           <div class="resources"><a href="https://doi.org/10.1016/j.neunet.2026.109370">Paper</a><a class="code-link" href="https://www.sciencedirect.com/science/article/pii/S0893608026008294">Code (supplementary)</a></div>
@@ -290,7 +173,7 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2026-06">
         <figure class="paper-figure"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.pdf" aria-label="View original figure in paper"><img src="assets/mixer.webp" alt="Multi-Delay Mixer with learnable temporal delay branches" width="646" height="335" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://dblp.org/rec/conf/cvpr/ShiLSLZWWZY26">Temporal Interaction in Spiking Transformers with Multi-Delay Mixer</a></div>
+          <h4 class="paper-title"><a href="https://dblp.org/rec/conf/cvpr/ShiLSLZWWZY26">Temporal Interaction in Spiking Transformers with Multi-Delay Mixer</a></h4>
           <p class="authors">Kexin Shi, Hanwen Liu, <strong>Zeyang Song</strong>, Yang Liu, Jieyuan Zhang, Shuai Wang, Jibin Wu, Malu Zhang, Yang Yang</p>
           <p class="venue">CVPR 2026 · <time class="date" datetime="2026-06">Jun 2026</time></p>
           <div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.html">Paper</a><a href="https://dblp.org/rec/conf/cvpr/ShiLSLZWWZY26">DBLP record</a></div>
@@ -299,17 +182,17 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2026-03">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2507.07396#page=4" aria-label="View original figure in paper"><img src="assets/iml.webp" alt="IML-Spikeformer architecture" width="1000" height="666" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://doi.org/10.1109/TNNLS.2025.3615971">IML-Spikeformer: Input-Aware Multilevel Spiking Transformer for Speech Processing</a></div>
+          <h4 class="paper-title"><a href="https://doi.org/10.1109/TNNLS.2025.3615971">IML-Spikeformer: Input-Aware Multilevel Spiking Transformer for Speech Processing</a></h4>
           <p class="authors"><strong>Zeyang Song</strong>, Shimin Zhang, Yuhong Chou, Jibin Wu, Haizhou Li</p>
           <p class="venue">IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 37(3), 2026 · <time class="date" datetime="2026-03">Mar 2026</time></p>
           <div class="resources"><a href="https://doi.org/10.1109/TNNLS.2025.3615971">Paper</a><a href="https://arxiv.org/abs/2507.07396">arXiv</a><a class="code-link" href="https://github.com/Pooookeman/IML-Spikeformer">Code</a></div>
         </div>
       </article>
-      <h3 class="year">2025</h3>
+      <h3 class="year" id="year-2025">2025</h3>
       <article class="publication" data-date="2025-10">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2507.04368#page=2" aria-label="View original figure in paper"><img src="assets/waspaa.webp" alt="Unified speech enhancement framework" width="255" height="332" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://doi.org/10.1109/WASPAA66052.2025.11230983">Long-Context Modeling Networks for Monaural Speech Enhancement: A Comparative Study</a></div>
+          <h4 class="paper-title"><a href="https://doi.org/10.1109/WASPAA66052.2025.11230983">Long-Context Modeling Networks for Monaural Speech Enhancement: A Comparative Study</a></h4>
           <p class="authors">Qiquan Zhang, Moran Chen, <strong>Zeyang Song</strong>, Hexin Liu, Xiangyu Zhang, Haizhou Li</p>
           <p class="venue">IEEE WASPAA 2025 · <time class="date" datetime="2025-10">Oct 2025</time></p>
           <div class="resources"><a href="https://doi.org/10.1109/WASPAA66052.2025.11230983">Paper</a><a href="https://arxiv.org/abs/2507.04368">arXiv</a></div>
@@ -318,17 +201,17 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2025-07">
         <figure class="paper-figure"><a href="https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25cp/zhang25cp.pdf#page=6" aria-label="View original figure in paper"><img src="assets/koop.webp" alt="KoopSTD comparison of dynamical-system metrics" width="953" height="131" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://proceedings.mlr.press/v267/zhang25cp.html">KoopSTD: Reliable Similarity Analysis between Dynamical Systems via Approximating Koopman Spectrum with Timescale Decoupling</a></div>
+          <h4 class="paper-title"><a href="https://proceedings.mlr.press/v267/zhang25cp.html">KoopSTD: Reliable Similarity Analysis between Dynamical Systems via Approximating Koopman Spectrum with Timescale Decoupling</a></h4>
           <p class="authors">Shimin Zhang, Ziyuan Ye, Yinsong Yan, <strong>Zeyang Song</strong>, Yujie Wu, Jibin Wu</p>
           <p class="venue">ICML 2025 · <time class="date" datetime="2025-07">Jul 2025</time></p>
           <div class="resources"><a href="https://proceedings.mlr.press/v267/zhang25cp.html">Paper</a><a class="code-link" href="https://github.com/ZhangShimin1/KoopSTD">Code</a></div>
         </div>
       </article>
-      <h3 class="year">2024</h3>
+      <h3 class="year" id="year-2024">2024</h3>
       <article class="publication" data-date="2024-09">
         <figure class="paper-figure"><a href="https://www.isca-archive.org/interspeech_2024/song24c_interspeech.pdf#page=2" aria-label="View original figure in paper"><img src="assets/ed.webp" alt="ED-sKWS architecture and early decision mechanism" width="465" height="403" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://www.isca-archive.org/interspeech_2024/song24c_interspeech.html">ED-sKWS: Early-Decision Spiking Neural Networks for Rapid, and Energy-Efficient Keyword Spotting</a></div>
+          <h4 class="paper-title"><a href="https://www.isca-archive.org/interspeech_2024/song24c_interspeech.html">ED-sKWS: Early-Decision Spiking Neural Networks for Rapid, and Energy-Efficient Keyword Spotting</a></h4>
           <p class="authors"><strong>Zeyang Song</strong>, Qianhui Liu, Qu Yang, Yizhou Peng, Haizhou Li</p>
           <p class="venue">Interspeech 2024 · <time class="date" datetime="2024-09">Sep 2024</time></p>
           <div class="resources"><a href="https://www.isca-archive.org/interspeech_2024/song24c_interspeech.html">Paper</a><a class="code-link" href="https://github.com/Pooookeman/ED-sKWS">Code</a></div>
@@ -337,7 +220,7 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2024-04">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2309.09469#page=2" aria-label="View original figure in paper"><img src="assets/leaf.webp" alt="Spiking-LEAF auditory frontend" width="394" height="277" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://doi.org/10.1109/ICASSP48485.2024.10446789">Spiking-LEAF: A Learnable Auditory Front-End for Spiking Neural Networks</a></div>
+          <h4 class="paper-title"><a href="https://doi.org/10.1109/ICASSP48485.2024.10446789">Spiking-LEAF: A Learnable Auditory Front-End for Spiking Neural Networks</a></h4>
           <p class="authors"><strong>Zeyang Song</strong>, Jibin Wu, Malu Zhang, Mike Zheng Shou, Haizhou Li</p>
           <p class="venue">ICASSP 2024 · <time class="date" datetime="2024-04">Apr 2024</time></p>
           <div class="resources"><a href="https://doi.org/10.1109/ICASSP48485.2024.10446789">Paper</a><a href="https://arxiv.org/abs/2309.09469">arXiv</a></div>
@@ -346,17 +229,17 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2024-04">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2403.05772#page=2" aria-label="View original figure in paper"><img src="assets/svad.webp" alt="Spiking neural voice activity detection architecture" width="432" height="466" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://arxiv.org/abs/2403.05772">sVAD: A Robust, Low-Power, and Light-Weight Voice Activity Detection with Spiking Neural Networks</a></div>
+          <h4 class="paper-title"><a href="https://arxiv.org/abs/2403.05772">sVAD: A Robust, Low-Power, and Light-Weight Voice Activity Detection with Spiking Neural Networks</a></h4>
           <p class="authors">Qu Yang, Qianhui Liu, Nan Li, Meng Ge, <strong>Zeyang Song</strong>, Haizhou Li</p>
           <p class="venue">ICASSP 2024 · <time class="date" datetime="2024-04">Apr 2024</time></p>
           <div class="resources"><a href="https://arxiv.org/abs/2403.05772">Paper</a></div>
         </div>
       </article>
-      <h3 class="year">2022</h3>
+      <h3 class="year" id="year-2022">2022</h3>
       <article class="publication" data-date="2022-10">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2111.14448#page=4" aria-label="View original figure in paper"><img src="assets/ava.webp" alt="Audio-visual speaker diarization system" width="814" height="202" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://doi.org/10.1145/3503161.3548027">AVA-AVD: Audio-Visual Speaker Diarization in the Wild</a></div>
+          <h4 class="paper-title"><a href="https://doi.org/10.1145/3503161.3548027">AVA-AVD: Audio-Visual Speaker Diarization in the Wild</a></h4>
           <p class="authors">Eric Zhongcong Xu, <strong>Zeyang Song</strong>, Satoshi Tsutsui, Chao Feng, Mang Ye, Mike Zheng Shou</p>
           <p class="venue">ACM Multimedia 2022 · <time class="date" datetime="2022-10">Oct 2022</time></p>
           <div class="resources"><a href="https://doi.org/10.1145/3503161.3548027">Paper</a><a href="https://arxiv.org/abs/2111.14448">arXiv</a><a class="code-link" href="https://github.com/zcxu-eric/AVA-AVD">Code</a></div>
@@ -365,17 +248,17 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       <article class="publication" data-date="2022-09">
         <figure class="paper-figure"><a href="https://www.isca-archive.org/interspeech_2022/song22c_interspeech.pdf#page=2" aria-label="View original figure in paper"><img src="assets/kd.webp" alt="Teacher-student knowledge distillation framework" width="464" height="272" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://www.isca-archive.org/interspeech_2022/song22c_interspeech.html">Knowledge Distillation for In-Memory Keyword Spotting Model</a></div>
+          <h4 class="paper-title"><a href="https://www.isca-archive.org/interspeech_2022/song22c_interspeech.html">Knowledge Distillation for In-Memory Keyword Spotting Model</a></h4>
           <p class="authors"><strong>Zeyang Song</strong>, Qi Liu, Qu Yang, Haizhou Li</p>
           <p class="venue">Interspeech 2022 · <time class="date" datetime="2022-09">Sep 2022</time></p>
           <div class="resources"><a href="https://www.isca-archive.org/interspeech_2022/song22c_interspeech.html">Paper</a></div>
         </div>
       </article>
-      <h3 class="year">2021</h3>
+      <h3 class="year" id="year-2021">2021</h3>
       <article class="publication" data-date="2021-04">
         <figure class="paper-figure"><a href="https://arxiv.org/pdf/2104.14965#page=4" aria-label="View original figure in paper"><img src="assets/uda.webp" alt="Two-stage unsupervised data augmentation framework" width="627" height="408" loading="lazy" decoding="async"></a></figure>
         <div class="paper-details">
-          <div class="paper-title"><a href="https://arxiv.org/abs/2104.14965">Unsupervised Data Augmentation for Object Detection</a></div>
+          <h4 class="paper-title"><a href="https://arxiv.org/abs/2104.14965">Unsupervised Data Augmentation for Object Detection</a></h4>
           <p class="authors">Yichen Zhang, <strong>Zeyang Song</strong>, Wenbo Li</p>
           <p class="venue">arXiv:2104.14965, 2021 · <time class="date" datetime="2021-04">Apr 2021</time></p>
           <div class="resources"><a href="https://arxiv.org/abs/2104.14965">Paper</a></div>
@@ -383,7 +266,7 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       </article>
     </section>
     <section id="education">
-      <h2><svg class="section-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1h2v1h2v1h2v1h2v2h-2v1h-2v1H4V7H2V6H0V4h2V3h2V2h2V1zM3 9h2v1h6V9h2v4h-2v1H5v-1H3zM14 7h1v6h-1z"/></svg>Education</h2>
+      <h2><svg class="section-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="#314762" d="M7 1h2v1h2v1h2v1h2v1h1v2h-2v1h-2v1h-2v1H6V9H4V8H2V7H0V5h1V4h2V3h2V2h2zM3 9h1v1h2v1h4v-1h2V9h1v4h-2v1H5v-1H3z"/><path fill="#7096c6" d="M6 4h4v1h3v1h-3v1H6V6H3V5h3zM5 11h1v1h4v-1h1v2H5z"/><path fill="#e79738" d="M8 5h7v6h1v3h-3v-3h1V6H8z"/></svg>Education</h2>
       <ul class="education">
         <li><span class="date">2021–2026</span><div><strong>National University of Singapore</strong><small>Ph.D., graduated June 2026 · Supervisors: Prof. Haizhou Li and Prof. Mike Zheng Shou</small></div></li>
         <li><span class="date">2021</span><div><strong>National University of Singapore</strong><small>M.Sc. in Computer Science</small></div></li>
@@ -391,7 +274,8 @@ footer{border-color:#a2b6a0}footer::before{background:#8dac8e;box-shadow:-14px 0
       </ul>
     </section>
   </main>
-  <footer>© 2026 Zeyang Song · <a href="#about">Back to top</a><details class="figure-credits"><summary>Figure credits</summary><p>Figures are excerpts from the cited papers. LIVoice-Simul: Fig. 2 from <a href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a> by Hao Guo, Wenqiang Liu, Zeyang Song et al., licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cropped for display.</p></details></footer>
+  <footer>© 2026 Zeyang Song · <a href="#top">Back to top</a><details class="figure-credits"><summary>Figure credits</summary><p>Figures are excerpts from the cited papers. LIVoice-Simul: Fig. 2 from <a href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a> by Hao Guo, Wenqiang Liu, Zeyang Song et al., licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cropped for display.</p></details></footer>
 </div>
+<script src="main.js"></script>
 </body>
 </html>
